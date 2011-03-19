@@ -20,6 +20,7 @@ salt -E '.*' cmd.run 'ls -l | grep foo'
 Or to explicitly list hosts, salt can take a list:
 ```bash
 salt -L foo.bar.baz,quo.qux cmd.run 'ps aux | grep foo'
+```
 
 ### Calling the function
 The function to call on the specified target is placed after the target specification.
