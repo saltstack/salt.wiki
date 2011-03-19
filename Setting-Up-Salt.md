@@ -29,3 +29,39 @@ The Arch Linux Salt package is available in the Arch Linux AUR (if you like Salt
 For help using packages in the Arch Linux AUR:
 
 [[https://wiki.archlinux.org/index.php/AUR]]
+
+## Simple Configuration
+The Salt configuration is very simple, the only requirement for setting up a salt master and minion is to set the location of the master in the minion configuration file. The configuration files will be installed to /etc/salt and are named after the respective components:
+
+* /etc/salt/master - The salt-master configuration
+* /etc/salt/minion - The salt minion configuration
+
+To make a minion check into the correct master simply edit the master variable in the minion configuration file to reference the master dns name or ipv4 address.
+
+For further configuration information consult the configuration guide.
+
+## Running Salt
+To run Salt you need to ensure that a master and a minion are running and referencing each other. Starting the master and minion daemons is done with the respective commands:
+
+To run the master as a daemon:
+```bash
+salt-master -d
+```
+To run the master in the foreground:
+```bash
+salt-master
+```
+To run the minion as a daemon:
+```bash
+salt-minion -d
+```
+To run the minion in the foreground:
+```bash
+salt-minion
+```
+
+Init scripts are available for Arch Linux:
+```bash
+/etc/rc.d/salt-master start
+/etc/rc.d/salt-minion start
+```
