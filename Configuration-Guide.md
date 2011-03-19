@@ -8,7 +8,7 @@ The configuration file for the salt-master is located at /etc/salt/master. The a
 The local interface to bind to, the default is all interfaces, or 0.0.0.0. 
 
 The syntax is:
-```bash
+```yaml
 interface: 192.168.0.1
 ```
 
@@ -16,7 +16,7 @@ interface: 192.168.0.1
 The network port to set up the publication interface, the default publish_port is 4505.
 
 The syntax is:
-```bash
+```yaml
 publish_port: 4505
 ```
 
@@ -24,7 +24,7 @@ publish_port: 4505
 The number of threads to start for receiving commands and replies from minions. If minions are stalling on replies because you have many minions, raise the worker_threads value. The default is 5.
 
 The syntax is:
-```bash
+```yaml
 worker_threads: 5
 ```
 
