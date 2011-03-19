@@ -5,3 +5,4 @@ Check out a few of the capabilities of Salt:
 * [[Writing-Salt-Modules]]
 * [[Setting-Up-Salt]]
 * [[Configuration-Guide]]
+* [[Salt-Command-Line-Client]]
