@@ -6,3 +6,4 @@ Check out a few of the capabilities of Salt:
 * [[Setting-Up-Salt]]
 * [[Configuration-Guide]]
 * [[Salt-Command-Line-Client]]
+* [[Using-the-Salt-Client-API]]
