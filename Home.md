@@ -2,6 +2,7 @@ Salt is a powerful remote execution manager that can be used to administer serve
 
 ## Using Salt
 Check out a few of the capabilities of Salt:
+
 * [[Writing-Salt-Modules]]
 * [[Setting-Up-Salt]]
 * [[Configuration-Guide]]
