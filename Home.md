@@ -7,4 +7,7 @@ Check out a few of the capabilities of Salt:
 * [[Configuration-Guide]]
 * [[Salt-Command-Line-Client]]
 * [[Using-the-Salt-Client-API]]
+
+## Salt Community
+* [[Mailing-List]]
 * [[Developing-Salt]]
