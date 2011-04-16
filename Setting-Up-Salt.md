@@ -23,6 +23,10 @@ This is a basic python setup, nothing fancy. Salt does require a number of depen
 * pycrypto - Another crypto backend
 * facter - Gathers information about minions
 
+Optional Dependencies:
+
+* gcc - dynamic cython module compiling
+
 ### Installing From Arch Linux Packages
 The Arch Linux Salt package is available in the Arch Linux AUR (if you like Salt vote for it on the Arch Linux AUR) [[https://aur.archlinux.org/packages.php?ID=47512]].
 
