@@ -1,5 +1,10 @@
 Salt is a powerful remote execution manager that can be used to administer servers in a fast and efficient way.
 
+## Understanding Salt
+
+* [[What-is-Salt?]]
+* [[Problems-Salt-Seeks-to-Solve]]
+
 ## Using Salt
 Check out a few of the capabilities of Salt:
 
