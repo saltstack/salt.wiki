@@ -69,3 +69,28 @@ Init scripts are available for Arch Linux:
 /etc/rc.d/salt-master start
 /etc/rc.d/salt-minion start
 ```
+
+## Manage Salt Public Keys
+Salt manages authentication with RSA public keys. the keys are managed on the salt master via the saltkey command. Once a salt minion checks into the salt master the salt master will save a copy of the minion key. Before the master can send commands to the minion the key needs to be "accepted". This is done with the saltkey command. Saltkey can also be used to list all of the minions that have checked into the master.
+
+List the Accepted and Unaccepted salt keys:
+```bash
+saltkey -L
+```
+
+Accept a minion key:
+```bash
+saltkey -a <minion id>
+```
+
+Accept all Unaccepted minion keys:
+```bash
+saltkey -A
+```
+
+Saltkey can also print out the contents of the minion keys so that they can be verified:
+```bash
+saltkey -p <minion id>
+```
+
+Once some of the minions are communicating with the master you can move on to using the salt command to execute commands on the minions - [[Using-the-Salt-Client-API]]
