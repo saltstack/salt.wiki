@@ -6,20 +6,20 @@ Since Salt modules are just python/cython modules there are no restraints as to 
 If adding a cython module the file must be named <modulename>.pyx so that the loader knows that the module needs to be imported as a cython module. The compilation of the cython module is automatic and happens when the minion starts, so only the *.pyx file is required.
 
 # Preloaded Modules Data
-When interacting with modules often it is nice to be able to read information dynamically about the minion, or load in configuration parameters for a module. Salt allows for different types of data to be loaded into the modules by the minion, as of this writing salt loads information gathered from facter and from the minion configuration file.
+When interacting with modules often it is nice to be able to read information dynamically about the minion, or load in configuration parameters for a module. Salt allows for different types of data to be loaded into the modules by the minion, as of this writing salt loads information gathered from the salt grains system and from the minion configuration file.
 
-## Facter Data
-Salt interacts with the exceptional tool "facter" from Puppet Labs to provide modules information about the underlying system. This allows for modules to be written dynamically with respect to the underlying hardware and OS.
+## Grains Data
+The salt minion detects information about the system when started. This allows for modules to be written dynamically with respect to the underlying hardware and OS. This information is referred to as salt grains, or "grains of salt". The grains system was introduced to replace facter, since relying on a ruby application from a python application was both slow and inefficient. Grains support replaces facter in all releases after 0.8
 
-The values returned by running facter on the minion are available in a dict by the name of __facter__ and can be accessed from within callable objects in the python module.
+The values detected by the salt grains on the minion are available in a dict by the name of __grains__ and can be accessed from within callable objects in the python modules.
 
-To see the contents of the facter dict for a given system in your deployment run the test function:
+To see the contents of the grains dict for a given system in your deployment run the grains.items function:
 
 ```bash
-salt 'hostname' test.facter
+salt 'hostname' grains.items
 ```
 
-To use the __facter__ dict simple call it as a python dict from within your code, an excellent example is available in the facter module: [[https://github.com/thatch45/salt/blob/master/salt/modules/facter.py]]
+To use the __grains__ dict simply call it as a python dict from within your code, an excellent example is available in the grains module: [[https://github.com/thatch45/salt/blob/master/salt/modules/grains.py]]
 
 ## Module Configuration
 Since parameters for configuring a module may be desired, salt allows for configuration information stored in the main minion config file to be passed to the modules.
