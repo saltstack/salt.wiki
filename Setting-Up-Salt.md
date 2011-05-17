@@ -16,7 +16,7 @@ python2 setup.py install
 #### Salt Dependencies
 This is a basic python setup, nothing fancy. Salt does require a number of dependencies though, all of which should be available in your distribution's packages.
 
-* python2.7 - python2.6 should work, but it is untested
+* python2.6
 * pyzmq - zeromq python bindings
 * python-m2crypto Crypto backend
 * python-yaml - Reading configuration files
