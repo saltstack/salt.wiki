@@ -21,7 +21,6 @@ This is a basic python setup, nothing fancy. Salt does require a number of depen
 * python-m2crypto Crypto backend
 * python-yaml - Reading configuration files
 * pycrypto - Another crypto backend
-* facter - Gathers information about minions
 
 Optional Dependencies:
 
