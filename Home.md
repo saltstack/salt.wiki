@@ -4,4 +4,4 @@ Salt documentation has moved to the salt homepage:
 [Saltstack.org](http://saltstack.org)
 
 If you wish to contribute to the salt documentation we are excited to work with you! The documentation is in the salt git tree under the doc directory and is managed by sphinx:
-[Docs Directory](https://github.com/thatch45/salt/tree/master/doc)
+[Docs Directory](https://github.com/saltstack/salt/tree/master/doc)
