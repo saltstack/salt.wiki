@@ -1,4 +1,8 @@
+![SaltStack Logo](http://saltstack.org/static/img/salt-logo-40.png)
+
 Salt is a powerful remote execution manager that can be used to administer servers in a fast and efficient way.
+
+Salt allows you to execute commands simultaneously on all of, or a select number of, machines at once. Salt also allows you to remotely configure these machines using simple to read and write yaml syntax.
 
 Salt documentation has moved to the salt homepage:
 [Saltstack.org](http://saltstack.org)
