@@ -4,6 +4,26 @@ Salt is a powerful remote execution manager that can be used to administer serve
 
 Salt allows you to execute commands simultaneously on all of, or a select number of, machines at once. Salt also allows you to remotely configure these machines using simple to read and write yaml syntax.
 
+For example, you can check the uptime of all of your servers with a command like this:
+```
+salt '*' test.ping
+```
+
+You can install packages, create users, check out git repositories, and a whole lot more with SALT too:
+```
+apache:
+   pkg:
+     - installed
+   service:
+     - running
+     - require:
+       - pkg: apache
+```
+
+The above file installs apache and ensures the service is running.
+
+It really is that simple!
+
 Salt documentation has moved to the salt homepage:
 [Saltstack.org](http://saltstack.org)
 
