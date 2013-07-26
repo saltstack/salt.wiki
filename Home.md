@@ -1,4 +1,4 @@
-![SaltStack Logo](http://saltstack.org/static/img/salt-logo-40.png)
+![SaltStack Logo](http://saltstack.com/images/SaltStack-Logo.png)
 
 Salt is a powerful remote execution manager that can be used to administer servers in a fast and efficient way.
 
