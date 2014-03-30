@@ -1,4 +1,3 @@
-
 ## top.sls
 The top file is used to map what SLS modules get loaded onto what minions via the state system.
 
@@ -84,8 +83,8 @@ Manage software packages.
 ### FUNCTIONS
 * installed – verify if a package is installed
 * latest – verify that the package is the latest version
-* purged
-* removed – verify if the package is removed
+* purged - verify if the package is removed, if not removes the package and all configuration files
+* removed – verify if the package is removed, if not removes the package
 
 ```
 httpd:
