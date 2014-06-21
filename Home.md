@@ -20,7 +20,13 @@ apache:
        - pkg: apache
 ```
 
-The above file installs apache and ensures the service is running.
+Save the above file as apache.sls then apply it to your hosts.
+
+```
+salt '*' state.sls apache
+```
+
+Then salt will install apache and ensures the service is running.
 
 It really is that simple!
 
