@@ -30,10 +30,10 @@ Then salt will install apache and ensures the service is running.
 
 It really is that simple!
 
-Salt documentation has moved to the salt homepage:
-[saltstack.com](http://docs.saltstack.com/)
+Salt documentation has moved to:
+[http://docs.saltstack.com](http://docs.saltstack.com/)
 
-If you wish to contribute to the salt documentation we are excited to work with you! The documentation is in the salt git tree under the doc directory and is managed by sphinx:
-[Docs Directory](https://github.com/saltstack/salt/tree/master/doc)
+If you wish to contribute to the salt documentation we are excited to work with you! The documentation is in the salt git repository under the doc directory and is managed by sphinx:
+[Docs Directory](https://github.com/saltstack/salt/tree/develop/doc)
 
 There also is a [cheat-sheet](https://github.com/saltstack/salt/wiki/Cheat-Sheet) available for quick reference.
