@@ -231,7 +231,7 @@ Mounting of filesystems.
 Configuration of the Linux kernel using sysctrl.
 
 ```
-vm.swappines:
+vm.swappiness:
   sysctl.present:
     - value: 20
 ```
