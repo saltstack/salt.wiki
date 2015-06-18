@@ -57,7 +57,7 @@ Manages files.
 * patch – apply a patch to a file
 * recurse – recurse through a subdirectory on master
 * rename – rename a file
-* sed – edit a file
+* replace – edit a file
 * symlink – create a symlink
 * touch – create an empty file or update m/atime
 * uncomment  - uncomment lines in a file
@@ -88,8 +88,7 @@ Manage software packages.
 
 ```
 httpd:
-  pkg:
-    - installed
+  pkg.installed
     - repo: mycustomrepo
     - skip_verify: True
     - version: 2.0.6~ubuntu3
@@ -107,8 +106,7 @@ Manage system daemons.
 
 ```
 apache:
-  service:
-    - running
+  service.running
     - name: httpd
     - enable: True
     - sig: httpd
@@ -126,8 +124,7 @@ Execution of arbitrary commands.
 
 ```
 date > /tmp/salt-run:
-  cmd:
-    - run
+  cmd.run
 ```
 
 ## cron
