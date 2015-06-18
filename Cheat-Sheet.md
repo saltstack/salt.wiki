@@ -24,11 +24,9 @@ base:
 
 ```
 apache:
-  pkg:
-    - installed
+  pkg.installed:
     - version: 2.2.23
-  service:
-    - running
+  service.running:
     - enable: True
 /var/www/index.html:      # ID declaration
   file:                   # state declaration
