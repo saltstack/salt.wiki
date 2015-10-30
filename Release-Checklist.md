@@ -14,7 +14,7 @@
 | Build and test Windows packages | Build open source packages for Windows and run unit tests on them. | @twangboy |
 | Post packages for testing | Post packages to staging for QA to test. | @dmurphy18 |
 | Post Windows packages for testing | Post Windows packages to staging for QA to test. | @twangboy |
-| Update installation steps | Send details on any changes to installation instructions to Jacob | @jfindlay |
+| Update installation steps | Send details on any changes to installation instructions to Jacob. | @jfindlay |
 | Create installation instructions 1st draft | Create the first draft of the installation instructions for repo.saltstack.com. Commit to ss-priv/sse-docs. | @jacobhammons |
 | Post draft installation instructions | Retrieve first draft installation instructions from ss-priv/sse-docs and post for review to repo.saltstack.com/staging. | @dmurphy18 |
 | Review installation instructions first draft | Review the first draft of the installation instructions for repo.saltstack.com. |  @dmurphy18, @jfindlay, @basepi/ @cachedout, @meggiebot |
