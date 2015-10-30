@@ -16,7 +16,7 @@
 | Post Windows packages for testing | Post Windows packages to staging for QA to test. | @twangboy |
 | Update installation steps | Send details on any changes to installation instructions to Jacob | @jfindlay |
 | Create installation instructions 1st draft | Create the first draft of the installation instructions for repo.saltstack.com. Commit to ss-priv/sse-docs. | @jacobhammons |
-| Post draft installation instructions | Retrieve first draft installation instructions from ss-priv/sse-docs and post for review to repo.saltstack.com/staging | @dmurphy18 |
+| Post draft installation instructions | Retrieve first draft installation instructions from ss-priv/sse-docs and post for review to repo.saltstack.com/staging. | @dmurphy18 |
 | Review installation instructions first draft | Review the first draft of the installation instructions for repo.saltstack.com. |  @dmurphy18, @jfindlay, @basepi/ @cachedout, @meggiebot |
 | Test and approve packages | Test all open source packages and approve them. | QA <br />1-@ssgward<br />2-@jfindlay |
 | Make packages live | Move open source packages to repo.saltstack.com. | 1-@dmurphy18<br />2-@utahdave|
