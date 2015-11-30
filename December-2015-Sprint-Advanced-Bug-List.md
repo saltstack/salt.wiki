@@ -1,0 +1,26 @@
+The advanced items have been selected from issues having the [`Help Wanted`](https://github.com/saltstack/salt/labels/Help%20Wanted) label.  You are encouraged to work on the issues in the list so that the concentrated sprint efforts will combine and unify for the greater good, but if you have something else you would like help working on, ping @jfindlay or @Ch3ll in IRC and we'll add it to the list.
+
+| Issue URL                                      | Pull Request URL | Assignee(s) |
+| ---------------------------------------------- | ---------------- | ----------- |
+| https://github.com/saltstack/salt/issues/10710 | | | 
+| https://github.com/saltstack/salt/issues/16744 | | |
+| https://github.com/saltstack/salt/issues/22383 | | |
+| https://github.com/saltstack/salt/issues/22747 | | |
+| https://github.com/saltstack/salt/issues/25000 | | |
+| https://github.com/saltstack/salt/issues/25169 | | |
+| https://github.com/saltstack/salt/issues/25617 | | |
+| https://github.com/saltstack/salt/issues/25947 | | |
+| https://github.com/saltstack/salt/issues/26129 | | |
+| https://github.com/saltstack/salt/issues/26358 | | |
+| https://github.com/saltstack/salt/issues/26474 | | |
+| https://github.com/saltstack/salt/issues/26685 | | |
+| https://github.com/saltstack/salt/issues/27056 | | |
+| https://github.com/saltstack/salt/issues/27160 | | |
+| https://github.com/saltstack/salt/issues/27368 | | |
+| https://github.com/saltstack/salt/issues/27605 | | |
+| https://github.com/saltstack/salt/issues/28171 | | |
+| https://github.com/saltstack/salt/issues/28411 | | |
+| https://github.com/saltstack/salt/issues/28586 | | |
+| https://github.com/saltstack/salt/issues/28763 | | |
+| https://github.com/saltstack/salt/issues/28973 | | |
+| https://github.com/saltstack/salt/issues/28974 | | |
