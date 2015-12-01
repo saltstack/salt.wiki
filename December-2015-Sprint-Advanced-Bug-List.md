@@ -1,6 +1,6 @@
-The advanced items have been selected from issues having the [`Help Wanted`](https://github.com/saltstack/salt/labels/Help%20Wanted) label.  You are encouraged to work on the issues in the list so that the concentrated sprint efforts will combine and unify for the greater good, but if you have something else you would like help working on, notify @jfindlay or @Ch3ll in IRC and we'll add it to the list.
-
 To get assigned to an issue, notify @jfindlay or @Ch3ll in irc://irc.freenode.net/#salt-devel and we will update the table accordingly. (Use https://webchat.freenode.net/ if you are not setup with an IRC client.)
+
+The advanced items have been selected from issues having the [`Help Wanted`](https://github.com/saltstack/salt/labels/Help%20Wanted) label.  You are encouraged to work on the issues in the list so that the concentrated sprint efforts will combine and unify for the greater good, but if you have something else you would like help working on, notify @jfindlay or @Ch3ll in IRC and we'll add it to the list.
 
 | Issue URL                                      | Pull Request URL | Assignee(s) |
 | ---------------------------------------------- | ---------------- | ----------- |
