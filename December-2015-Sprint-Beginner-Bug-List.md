@@ -1,5 +1,7 @@
 The beginner items consist of replacing all `return False` statements in the `__virtual__` functions in the files named with `return (False, '<reason>')`, where `<reason>` is the reason the module cannot be loaded.  See [the documentation](https://docs.saltstack.com/en/latest/ref/modules/index.html#returning-error-information-from-virtual) for an example.
 
+To get assigned to an issue, notify @jfindlay or @Ch3ll in irc://irc.freenode.net/#salt-dev-training and we will update the table accordingly. (Use https://webchat.freenode.net/ if you are not setup with an IRC client.
+
 | Execution Module                     | Pull Request URL | Assignee(s) |
 | ------------------------------------ | ---------------- | ----------- |
 | salt/modules/alternatives.py         | | |
