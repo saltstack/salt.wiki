@@ -166,7 +166,7 @@ The beginner items consist of replacing all `return False` statements in the `__
 | salt/modules/splunk_search.py        | | |
 | salt/modules/sqlite3.py              | | |
 | salt/modules/ssh_package.py          | | |
-| salt/modules/ssh.py                  | | |
+| salt/modules/ssh.py                  | | @slupers|
 | salt/modules/ssh_service.py          | | |
 | salt/modules/status.py               | | |
 | salt/modules/stormpath.py            | | |
