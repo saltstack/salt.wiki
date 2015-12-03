@@ -76,7 +76,7 @@ The beginner items consist of replacing all `return False` statements in the `__
 | salt/modules/influx.py               | | |
 | salt/modules/ipset.py                | | |
 | salt/modules/iptables.py             | | |
-| salt/modules/junos.py                | | |
+| salt/modules/junos.py                | | @Darien |
 | salt/modules/kerberos.py             | | |
 | salt/modules/keyboard.py             | | |
 | salt/modules/keystone.py             | | |
