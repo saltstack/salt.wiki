@@ -12,7 +12,7 @@ The advanced items have been selected from issues having the [`Help Wanted`](htt
 | https://github.com/saltstack/salt/issues/25169 | | |
 | https://github.com/saltstack/salt/issues/25617 | | |
 | https://github.com/saltstack/salt/issues/25947 | | |
-| https://github.com/saltstack/salt/issues/26129 | | |
+| https://github.com/saltstack/salt/issues/26129 | fixed | @simonbp |
 | https://github.com/saltstack/salt/issues/26358 | | |
 | https://github.com/saltstack/salt/issues/26474 | | |
 | https://github.com/saltstack/salt/issues/26685 | | |
