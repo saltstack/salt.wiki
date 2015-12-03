@@ -150,7 +150,7 @@ The beginner items consist of replacing all `return False` statements in the `__
 | salt/modules/rpm.py                  | | |
 | salt/modules/saltcloudmod.py         | | |
 | salt/modules/selinux.py              | | |
-| salt/modules/sensors.py              | | |
+| salt/modules/sensors.py              | | @AsocPro |
 | salt/modules/serverdensity_device.py | | |
 | salt/modules/service.py              | https://github.com/saltstack/salt/pull/29363 | @AsocPro |
 | salt/modules/smartos_imgadm.py       | | |
