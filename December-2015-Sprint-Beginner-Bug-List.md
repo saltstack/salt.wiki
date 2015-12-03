@@ -202,7 +202,7 @@ The beginner items consist of replacing all `return False` statements in the `__
 | salt/modules/win_path.py             | | |
 | salt/modules/win_pkg.py              | | |
 | salt/modules/win_powercfg.py         | | |
-| salt/modules/win_repo.py             | | @daveneeley |
+| salt/modules/win_repo.py             | https://github.com/saltstack/salt/pull/29367 | @daveneeley |
 | salt/modules/win_servermanager.py    | | |
 | salt/modules/win_service.py          | | |
 | salt/modules/win_shadow.py           | | |
