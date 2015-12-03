@@ -10,7 +10,7 @@ The beginner items consist of replacing all `return False` statements in the `__
 | salt/modules/archive.py              | | @SyedAli |
 | salt/modules/at.py                   | https://github.com/saltstack/salt/pull/29368 | @SyedAli |
 | salt/modules/augeas_cfg.py           | https://github.com/saltstack/salt/pull/29355 | @spuder |
-| salt/modules/aws_sqs.py              | | |
+| salt/modules/aws_sqs.py              | https://github.com/saltstack/salt/pull/29368 | @syedali |
 | salt/modules/bamboohr.py             | | |
 | salt/modules/bluez.py                | | |
 | salt/modules/boto_asg.py             | | |
