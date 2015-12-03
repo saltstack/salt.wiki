@@ -100,7 +100,7 @@ The beginner items consist of replacing all `return False` statements in the `__
 | salt/modules/mongodb.py              | | |
 | salt/modules/monit.py                | | |
 | salt/modules/moosefs.py              | | |
-| salt/modules/mount.py                | | |
+| salt/modules/mount.py                | | @dn3ff |
 | salt/modules/mssql.py                | | |
 | salt/modules/munin.py                | | |
 | salt/modules/mysql.py                | | |
