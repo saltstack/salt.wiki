@@ -5,7 +5,7 @@ The beginner items consist of replacing all `return False` statements in the `__
 | Execution Module                     | Pull Request URL | Assignee(s) |
 | ------------------------------------ | ---------------- | ----------- |
 | salt/modules/alternatives.py         | | |
-| salt/modules/apache.py               | | @brian_simons |
+| salt/modules/apache.py               | https://github.com/saltstack/salt/pull/29352 | @brian_simons |
 | salt/modules/aptpkg.py               | | |
 | salt/modules/archive.py              | | |
 | salt/modules/at.py                   | | |
