@@ -9,7 +9,7 @@ The beginner items consist of replacing all `return False` statements in the `__
 | salt/modules/aptpkg.py               | | |
 | salt/modules/archive.py              | | |
 | salt/modules/at.py                   | | |
-| salt/modules/augeas_cfg.py           | | |
+| salt/modules/augeas_cfg.py           | | @spuder |
 | salt/modules/aws_sqs.py              | | |
 | salt/modules/bamboohr.py             | | |
 | salt/modules/bluez.py                | | |
@@ -34,7 +34,7 @@ The beginner items consist of replacing all `return False` statements in the `__
 | salt/modules/cassandra.py            | | |
 | salt/modules/chassis.py              | | |
 | salt/modules/chef.py                 | https://github.com/saltstack/salt/pull/29354 | @spuder |
-| salt/modules/chocolatey.py           | | |
+| salt/modules/chocolatey.py           | | @spuder |
 | salt/modules/cloud.py                | | |
 | salt/modules/cpan.py                 | | |
 | salt/modules/cron.py                 | | |
