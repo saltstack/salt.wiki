@@ -17,7 +17,7 @@ The beginner items consist of replacing all `return False` statements in the `__
 | salt/modules/boto_cfn.py             | | |
 | salt/modules/boto_cloudwatch.py      | https://github.com/saltstack/salt/pull/28624 | @hyn-salt |
 | salt/modules/boto_dynamodb.py        | | |
-| salt/modules/boto_ec2.py             | | |
+| salt/modules/boto_ec2.py             | | @michaelcoyote |
 | salt/modules/boto_elasticache.py     | | |
 | salt/modules/boto_elb.py             | | |
 | salt/modules/boto_iam.py             | | |
@@ -166,7 +166,7 @@ The beginner items consist of replacing all `return False` statements in the `__
 | salt/modules/splunk_search.py        | | |
 | salt/modules/sqlite3.py              | | |
 | salt/modules/ssh_package.py          | | |
-| salt/modules/ssh.py                  | | @slupers|
+| salt/modules/ssh.py                  | https://github.com/saltstack/salt/pull/29359 | @slupers|
 | salt/modules/ssh_service.py          | | |
 | salt/modules/status.py               | | |
 | salt/modules/stormpath.py            | | |
