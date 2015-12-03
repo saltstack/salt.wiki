@@ -158,7 +158,7 @@ The beginner items consist of replacing all `return False` statements in the `__
 | salt/modules/smartos_vmadm.py        | | |
 | salt/modules/smbios.py               | | |
 | salt/modules/smf.py                  | | |
-| salt/modules/smtp.py                 | | @AsocPro |
+| salt/modules/smtp.py                 | https://github.com/saltstack/salt/pull/29366 | @AsocPro |
 | salt/modules/solarisips.py           | | |
 | salt/modules/solarispkg.py           | | |
 | salt/modules/solaris_shadow.py       | | |
