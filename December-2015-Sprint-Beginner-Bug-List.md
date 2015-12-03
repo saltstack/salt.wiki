@@ -138,7 +138,7 @@ The beginner items consist of replacing all `return False` statements in the `__
 | salt/modules/quota.py                | | |
 | salt/modules/rallydev.py             | | |
 | salt/modules/rbenv.py                | | |
-| salt/modules/rdp.py                  | | |
+| salt/modules/rdp.py                  | https://github.com/saltstack/salt/pull/29373 | @daveneeley |
 | salt/modules/redismod.py             | | |
 | salt/modules/reg.py                  | | |
 | salt/modules/rest_package.py         | | |
@@ -151,7 +151,7 @@ The beginner items consist of replacing all `return False` statements in the `__
 | salt/modules/saltcloudmod.py         | | |
 | salt/modules/selinux.py              | | |
 | salt/modules/sensors.py              | https://github.com/saltstack/salt/pull/29370 | @AsocPro |
-| salt/modules/serverdensity_device.py | | @AsocPro |
+| salt/modules/serverdensity_device.py | https://github.com/saltstack/salt/pull/29374 | @AsocPro |
 | salt/modules/service.py              | https://github.com/saltstack/salt/pull/29363 | @AsocPro |
 | salt/modules/smartos_imgadm.py       | | |
 | salt/modules/smartos_virt.py         | | |
