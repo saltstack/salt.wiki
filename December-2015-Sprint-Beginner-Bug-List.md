@@ -6,7 +6,7 @@ The beginner items consist of replacing all `return False` statements in the `__
 | ------------------------------------ | ---------------- | ----------- |
 | salt/modules/alternatives.py         | https://github.com/saltstack/salt/pull/29351 | @jfindlay |
 | salt/modules/apache.py               | https://github.com/saltstack/salt/pull/29352 | @brian_simons |
-| salt/modules/aptpkg.py               | | |
+| salt/modules/aptpkg.py               | | @SyedAli |
 | salt/modules/archive.py              | | |
 | salt/modules/at.py                   | | |
 | salt/modules/augeas_cfg.py           | https://github.com/saltstack/salt/pull/29355 | @spuder |
