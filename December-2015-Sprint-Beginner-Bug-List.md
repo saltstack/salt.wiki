@@ -16,7 +16,7 @@ The beginner items consist of replacing all `return False` statements in the `__
 | salt/modules/boto_asg.py             | | |
 | salt/modules/boto_cfn.py             | https://github.com/saltstack/salt/pull/29368 | @syedali |
 | salt/modules/boto_cloudwatch.py      | https://github.com/saltstack/salt/pull/28624 | @hyn-salt |
-| salt/modules/boto_dynamodb.py        | | |
+| salt/modules/boto_dynamodb.py        | | @syedali |
 | salt/modules/boto_ec2.py             | | @michaelcoyote |
 | salt/modules/boto_elasticache.py     | | |
 | salt/modules/boto_elb.py             | | |
