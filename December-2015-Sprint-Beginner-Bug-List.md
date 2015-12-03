@@ -188,7 +188,7 @@ The beginner items consist of replacing all `return False` statements in the `__
 | salt/modules/uwsgi.py                | | |
 | salt/modules/varnish.py              | | |
 | salt/modules/vbox_guest.py           | | |
-| salt/modules/virt.py                 | | |
+| salt/modules/virt.py                 | | @carson_anderson |
 | salt/modules/win_autoruns.py         | | |
 | salt/modules/win_dacl.py             | | |
 | salt/modules/win_disk.py             | | |
