@@ -33,7 +33,7 @@ The beginner items consist of replacing all `return False` statements in the `__
 | salt/modules/cassandra_cql.py        | | |
 | salt/modules/cassandra.py            | | |
 | salt/modules/chassis.py              | | |
-| salt/modules/chef.py                 | https://github.com/saltstack/salt/pull/29352 | @spuder |
+| salt/modules/chef.py                 | https://github.com/saltstack/salt/pull/29354 | @spuder |
 | salt/modules/chocolatey.py           | | |
 | salt/modules/cloud.py                | | |
 | salt/modules/cpan.py                 | | |
