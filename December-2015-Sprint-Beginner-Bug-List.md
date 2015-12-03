@@ -47,7 +47,7 @@ The beginner items consist of replacing all `return False` statements in the `__
 | salt/modules/debian_ip.py            | | |
 | salt/modules/debian_service.py       | | |
 | salt/modules/deb_postgres.py         | | |
-| salt/modules/disk.py                 | | |
+| salt/modules/disk.py                 | | daveneeley |
 | salt/modules/dnsmasq.py              | | |
 | salt/modules/dockerio.py             | | |
 | salt/modules/drac.py                 | | |
