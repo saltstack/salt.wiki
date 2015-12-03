@@ -37,7 +37,7 @@ The beginner items consist of replacing all `return False` statements in the `__
 | salt/modules/chocolatey.py           | https://github.com/saltstack/salt/pull/29356 | @spuder |
 | salt/modules/cloud.py                | | |
 | salt/modules/cpan.py                 | | @carsonoid|
-| salt/modules/cron.py                 | | |
+| salt/modules/cron.py                 | https://github.com/saltstack/salt/pull/29360 | @indrgun |
 | salt/modules/cyg.py                  | | |
 | salt/modules/darwin_pkgutil.py       | | |
 | salt/modules/ddns.py                 | | |
