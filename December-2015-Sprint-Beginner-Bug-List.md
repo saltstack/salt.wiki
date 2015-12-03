@@ -54,7 +54,7 @@ The beginner items consist of replacing all `return False` statements in the `__
 | salt/modules/dracr.py                | | |
 | salt/modules/ebuild.py               | | |
 | salt/modules/eix.py                  | | |
-| salt/modules/elasticsearch.py        | | |
+| salt/modules/elasticsearch.py        | | @spuder |
 | salt/modules/eselect.py              | | |
 | salt/modules/extfs.py                | | |
 | salt/modules/file.py                 | | |
