@@ -5,9 +5,9 @@ The advanced items have been selected from issues having the [`Help Wanted`](htt
 | Issue URL                                      | Pull Request URL | Assignee(s) |
 | ---------------------------------------------- | ---------------- | ----------- |
 | https://github.com/saltstack/salt/issues/10710 | | | 
-| https://github.com/saltstack/salt/issues/16744 | | cro |
+| https://github.com/saltstack/salt/issues/16744 | | @cro |
 | https://github.com/saltstack/salt/issues/22383 | | |
-| https://github.com/saltstack/salt/issues/22747 | | |
+| https://github.com/saltstack/salt/issues/22747 | | @simonbp |
 | https://github.com/saltstack/salt/issues/25000 | | |
 | https://github.com/saltstack/salt/issues/25169 | | |
 | https://github.com/saltstack/salt/issues/25617 | | |
