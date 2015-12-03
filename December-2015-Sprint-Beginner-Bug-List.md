@@ -76,7 +76,7 @@ The beginner items consist of replacing all `return False` statements in the `__
 | salt/modules/influx.py               | | |
 | salt/modules/ipset.py                | | |
 | salt/modules/iptables.py             | | |
-| salt/modules/junos.py                | | @Darien |
+| salt/modules/junos.py                | https://github.com/saltstack/salt/pull/29378 | @Darien |
 | salt/modules/kerberos.py             | | |
 | salt/modules/keyboard.py             | | |
 | salt/modules/keystone.py             | | |
@@ -93,7 +93,7 @@ The beginner items consist of replacing all `return False` statements in the `__
 | salt/modules/lxc.py                  | | |
 | salt/modules/mac_group.py            | | |
 | salt/modules/macports.py             | | |
-| salt/modules/mac_user.py             | | |
+| salt/modules/mac_user.py             | | @Darien |
 | salt/modules/makeconf.py             | | |
 | salt/modules/mdadm.py                | | |
 | salt/modules/mod_random.py           | | |
