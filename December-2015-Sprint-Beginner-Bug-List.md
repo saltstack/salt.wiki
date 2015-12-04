@@ -144,7 +144,7 @@ The beginner items consist of replacing all `return False` statements in the `__
 | salt/modules/rest_package.py         | | |
 | salt/modules/rest_service.py         | | |
 | salt/modules/rh_ip.py                | | |
-| salt/modules/rh_service.py           | | |
+| salt/modules/rh_service.py           | https://github.com/saltstack/salt/pull/29454 | @jfindlay |
 | salt/modules/riak.py                 | | |
 | salt/modules/rpmbuild.py             | | |
 | salt/modules/rpm.py                  | | |
