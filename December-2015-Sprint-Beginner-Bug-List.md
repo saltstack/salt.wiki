@@ -11,7 +11,7 @@ The beginner items consist of replacing all `return False` statements in the `__
 | salt/modules/at.py                   | https://github.com/saltstack/salt/pull/29368 | @SyedAli |
 | salt/modules/augeas_cfg.py           | https://github.com/saltstack/salt/pull/29355 | @spuder |
 | salt/modules/aws_sqs.py              | https://github.com/saltstack/salt/pull/29368 | @syedali |
-| salt/modules/bamboohr.py             | | |
+| salt/modules/bamboohr.py             | https://github.com/saltstack/salt/pull/29432 | @brendan-rius |
 | salt/modules/bluez.py                | | |
 | salt/modules/boto_asg.py             | | |
 | salt/modules/boto_cfn.py             | https://github.com/saltstack/salt/pull/29368 | @syedali |
@@ -19,7 +19,7 @@ The beginner items consist of replacing all `return False` statements in the `__
 | salt/modules/boto_dynamodb.py        | https://github.com/saltstack/salt/pull/29368 | @syedali |
 | salt/modules/boto_ec2.py             | https://github.com/saltstack/salt/pull/29415 | @michaelcoyote |
 | salt/modules/boto_elasticache.py     | https://github.com/saltstack/salt/pull/29368 | @sysedali |
-| salt/modules/boto_elb.py             | | @michaelcoyote |
+| salt/modules/boto_elb.py             | https://github.com/saltstack/salt/pull/29436 | @michaelcoyote |
 | salt/modules/boto_iam.py             | | |
 | salt/modules/boto_kms.py             | | |
 | salt/modules/boto_rds.py             | | |
