@@ -216,8 +216,8 @@ The beginner items consist of replacing all `return False` statements in the `__
 | salt/modules/xapi.py                 | | |
 | salt/modules/xmpp.py                 | | |
 | salt/modules/yumpkg.py               | | |
-| salt/modules/zfs.py                  | | |
-| salt/modules/zk_concurrency.py       | | |
-| salt/modules/znc.py                  | | |
-| salt/modules/zpool.py                | | |
-| salt/modules/zypper.py               | | |
+| salt/modules/zfs.py                  | | @michaelcoyote |
+| salt/modules/zk_concurrency.py       | | @michaelcoyote |
+| salt/modules/znc.py                  | | @michaelcoyote |
+| salt/modules/zpool.py                | | @michaelcoyote |
+| salt/modules/zypper.py               | | @michaelcoyote |
