@@ -206,7 +206,7 @@ The beginner items consist of replacing all `return False` statements in the `__
 | salt/modules/win_servermanager.py    | | |
 | salt/modules/win_service.py          | | |
 | salt/modules/win_shadow.py           | | |
-| salt/modules/win_status.py           | | |
+| salt/modules/win_status.py           | https://github.com/saltstack/salt/pull/29399 | @jfindlay |
 | salt/modules/win_system.py           | | |
 | salt/modules/win_task.py             | | |
 | salt/modules/win_timezone.py         | | |
