@@ -126,16 +126,16 @@ The beginner items consist of replacing all `return False` statements in the `__
 | salt/modules/pkgng.py                | | |
 | salt/modules/pkgutil.py              | | |
 | salt/modules/portage_config.py       | | |
-| salt/modules/postfix.py              | | |
+| salt/modules/postfix.py              | #29478 | @tbaker57 |
 | salt/modules/postgres.py             | | |
 | salt/modules/poudriere.py            | | |
 | salt/modules/powerpath.py            | | |
-| salt/modules/ps.py                   | | |
+| salt/modules/ps.py                   | #29478 | @tbaker57 |
 | salt/modules/puppet.py               | | |
-| salt/modules/pw_user.py              | | |
+| salt/modules/pw_user.py              | #29478 | @tbaker57 |
 | salt/modules/qemu_img.py             | | |
 | salt/modules/qemu_nbd.py             | | |
-| salt/modules/quota.py                | | |
+| salt/modules/quota.py                | #29478 | @tbaker57 |
 | salt/modules/rallydev.py             | | |
 | salt/modules/rbenv.py                | | |
 | salt/modules/rdp.py                  | #29373 | @daveneeley |
@@ -143,7 +143,7 @@ The beginner items consist of replacing all `return False` statements in the `__
 | salt/modules/reg.py                  | | |
 | salt/modules/rest_package.py         | | |
 | salt/modules/rest_service.py         | | |
-| salt/modules/rh_ip.py                | | |
+| salt/modules/rh_ip.py                | #29478 | @tbaker57 |
 | salt/modules/rh_service.py           | #29454 | @jfindlay |
 | salt/modules/riak.py                 | | |
 | salt/modules/rpmbuild.py             | | |
@@ -167,7 +167,7 @@ The beginner items consist of replacing all `return False` statements in the `__
 | salt/modules/sqlite3.py              | | |
 | salt/modules/ssh_package.py          | | |
 | salt/modules/ssh.py                  | #29359 | @slupers|
-| salt/modules/ssh_service.py          | | |
+| salt/modules/ssh_service.py          | #29478 | @tbaker57 |
 | salt/modules/status.py               | | |
 | salt/modules/stormpath.py            | | |
 | salt/modules/sudo.py                 | | |
@@ -180,11 +180,11 @@ The beginner items consist of replacing all `return False` statements in the `__
 | salt/modules/test_virtual.py         | | |
 | salt/modules/timezone.py             | | |
 | salt/modules/tls.py                  | | |
-| salt/modules/tomcat.py               | | |
+| salt/modules/tomcat.py               | #29478 | @tbaker57 |
 | salt/modules/tuned.py                | | |
 | salt/modules/twilio_notify.py        | | |
 | salt/modules/upstart.py              | | |
-| salt/modules/useradd.py              | | |
+| salt/modules/useradd.py              | #29478 | @tbaker57 |
 | salt/modules/uwsgi.py                | | |
 | salt/modules/varnish.py              | | |
 | salt/modules/vbox_guest.py           | | |
