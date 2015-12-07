@@ -4,22 +4,22 @@ The beginner items consist of replacing all `return False` statements in the `__
 
 | Execution Module                     | Pull Request URL | Assignee(s) |
 | ------------------------------------ | ---------------- | ----------- |
-| salt/modules/alternatives.py         | https://github.com/saltstack/salt/pull/29351 | @jfindlay |
-| salt/modules/apache.py               | https://github.com/saltstack/salt/pull/29352 | @brian_simons |
-| salt/modules/aptpkg.py               | https://github.com/saltstack/salt/pull/29362 | @SyedAli |
+| salt/modules/alternatives.py         | #29351 | @jfindlay |
+| salt/modules/apache.py               | #29352 | @brian_simons |
+| salt/modules/aptpkg.py               | #29362 | @SyedAli |
 | salt/modules/archive.py              | | @SyedAli |
-| salt/modules/at.py                   | https://github.com/saltstack/salt/pull/29368 | @SyedAli |
-| salt/modules/augeas_cfg.py           | https://github.com/saltstack/salt/pull/29355 | @spuder |
-| salt/modules/aws_sqs.py              | https://github.com/saltstack/salt/pull/29368 | @syedali |
-| salt/modules/bamboohr.py             | https://github.com/saltstack/salt/pull/29432 | @brendan-rius |
+| salt/modules/at.py                   | #29368 | @SyedAli |
+| salt/modules/augeas_cfg.py           | #29355 | @spuder |
+| salt/modules/aws_sqs.py              | #29368 | @syedali |
+| salt/modules/bamboohr.py             | #29432 | @brendan-rius |
 | salt/modules/bluez.py                | | |
 | salt/modules/boto_asg.py             | | |
-| salt/modules/boto_cfn.py             | https://github.com/saltstack/salt/pull/29368 | @syedali |
-| salt/modules/boto_cloudwatch.py      | https://github.com/saltstack/salt/pull/28624 | @hyn-salt |
-| salt/modules/boto_dynamodb.py        | https://github.com/saltstack/salt/pull/29368 | @syedali |
-| salt/modules/boto_ec2.py             | https://github.com/saltstack/salt/pull/29415 | @michaelcoyote |
-| salt/modules/boto_elasticache.py     | https://github.com/saltstack/salt/pull/29368 | @sysedali |
-| salt/modules/boto_elb.py             | https://github.com/saltstack/salt/pull/29436 | @michaelcoyote |
+| salt/modules/boto_cfn.py             | #29368 | @syedali |
+| salt/modules/boto_cloudwatch.py      | #28624 | @hyn-salt |
+| salt/modules/boto_dynamodb.py        | #29368 | @syedali |
+| salt/modules/boto_ec2.py             | #29415 | @michaelcoyote |
+| salt/modules/boto_elasticache.py     | #29368 | @sysedali |
+| salt/modules/boto_elb.py             | #29436 | @michaelcoyote |
 | salt/modules/boto_iam.py             | | |
 | salt/modules/boto_kms.py             | | |
 | salt/modules/boto_rds.py             | | |
@@ -33,11 +33,11 @@ The beginner items consist of replacing all `return False` statements in the `__
 | salt/modules/cassandra_cql.py        | | |
 | salt/modules/cassandra.py            | | |
 | salt/modules/chassis.py              | | |
-| salt/modules/chef.py                 | https://github.com/saltstack/salt/pull/29354 | @spuder |
-| salt/modules/chocolatey.py           | https://github.com/saltstack/salt/pull/29356 | @spuder |
+| salt/modules/chef.py                 | #29354 | @spuder |
+| salt/modules/chocolatey.py           | #29356 | @spuder |
 | salt/modules/cloud.py                | | |
-| salt/modules/cpan.py                 | https://github.com/saltstack/salt/pull/29357 | @carsonoid|
-| salt/modules/cron.py                 | https://github.com/saltstack/salt/pull/29360 | @indrgun |
+| salt/modules/cpan.py                 | #29357 | @carsonoid|
+| salt/modules/cron.py                 | #29360 | @indrgun |
 | salt/modules/cyg.py                  | | |
 | salt/modules/darwin_pkgutil.py       | | |
 | salt/modules/ddns.py                 | | |
@@ -47,14 +47,14 @@ The beginner items consist of replacing all `return False` statements in the `__
 | salt/modules/debian_ip.py            | | |
 | salt/modules/debian_service.py       | | |
 | salt/modules/deb_postgres.py         | | |
-| salt/modules/disk.py                 | https://github.com/saltstack/salt/pull/29361 | @daveneeley |
+| salt/modules/disk.py                 | #29361 | @daveneeley |
 | salt/modules/dnsmasq.py              | | |
 | salt/modules/dockerio.py             | | |
 | salt/modules/drac.py                 | | |
 | salt/modules/dracr.py                | | |
 | salt/modules/ebuild.py               | | |
 | salt/modules/eix.py                  | | |
-| salt/modules/elasticsearch.py        | https://github.com/saltstack/salt/pull/29358 | @spuder |
+| salt/modules/elasticsearch.py        | #29358 | @spuder |
 | salt/modules/eselect.py              | | |
 | salt/modules/extfs.py                | | |
 | salt/modules/file.py                 | | |
@@ -76,7 +76,7 @@ The beginner items consist of replacing all `return False` statements in the `__
 | salt/modules/influx.py               | | |
 | salt/modules/ipset.py                | | |
 | salt/modules/iptables.py             | | |
-| salt/modules/junos.py                | https://github.com/saltstack/salt/pull/29378 | @Darien |
+| salt/modules/junos.py                | #29378 | @Darien |
 | salt/modules/kerberos.py             | | |
 | salt/modules/keyboard.py             | | |
 | salt/modules/keystone.py             | | |
@@ -138,27 +138,27 @@ The beginner items consist of replacing all `return False` statements in the `__
 | salt/modules/quota.py                | | |
 | salt/modules/rallydev.py             | | |
 | salt/modules/rbenv.py                | | |
-| salt/modules/rdp.py                  | https://github.com/saltstack/salt/pull/29373 | @daveneeley |
+| salt/modules/rdp.py                  | #29373 | @daveneeley |
 | salt/modules/redismod.py             | | |
 | salt/modules/reg.py                  | | |
 | salt/modules/rest_package.py         | | |
 | salt/modules/rest_service.py         | | |
 | salt/modules/rh_ip.py                | | |
-| salt/modules/rh_service.py           | https://github.com/saltstack/salt/pull/29454 | @jfindlay |
+| salt/modules/rh_service.py           | #29454 | @jfindlay |
 | salt/modules/riak.py                 | | |
 | salt/modules/rpmbuild.py             | | |
 | salt/modules/rpm.py                  | | |
 | salt/modules/saltcloudmod.py         | | |
-| salt/modules/selinux.py              | https://github.com/saltstack/salt/pull/29377 | @AsocPro |
-| salt/modules/sensors.py              | https://github.com/saltstack/salt/pull/29370 | @AsocPro |
-| salt/modules/serverdensity_device.py | https://github.com/saltstack/salt/pull/29374 | @AsocPro |
-| salt/modules/service.py              | https://github.com/saltstack/salt/pull/29363 | @AsocPro |
+| salt/modules/selinux.py              | #29377 | @AsocPro |
+| salt/modules/sensors.py              | #29370 | @AsocPro |
+| salt/modules/serverdensity_device.py | #29374 | @AsocPro |
+| salt/modules/service.py              | #29363 | @AsocPro |
 | salt/modules/smartos_imgadm.py       | | |
 | salt/modules/smartos_virt.py         | | |
 | salt/modules/smartos_vmadm.py        | | |
 | salt/modules/smbios.py               | | |
 | salt/modules/smf.py                  | | |
-| salt/modules/smtp.py                 | https://github.com/saltstack/salt/pull/29366 | @AsocPro |
+| salt/modules/smtp.py                 | #29366 | @AsocPro |
 | salt/modules/solarisips.py           | | |
 | salt/modules/solarispkg.py           | | |
 | salt/modules/solaris_shadow.py       | | |
@@ -166,7 +166,7 @@ The beginner items consist of replacing all `return False` statements in the `__
 | salt/modules/splunk_search.py        | | |
 | salt/modules/sqlite3.py              | | |
 | salt/modules/ssh_package.py          | | |
-| salt/modules/ssh.py                  | https://github.com/saltstack/salt/pull/29359 | @slupers|
+| salt/modules/ssh.py                  | #29359 | @slupers|
 | salt/modules/ssh_service.py          | | |
 | salt/modules/status.py               | | |
 | salt/modules/stormpath.py            | | |
@@ -188,7 +188,7 @@ The beginner items consist of replacing all `return False` statements in the `__
 | salt/modules/uwsgi.py                | | |
 | salt/modules/varnish.py              | | |
 | salt/modules/vbox_guest.py           | | |
-| salt/modules/virt.py                 | https://github.com/saltstack/salt/pull/29364 | @carson_anderson |
+| salt/modules/virt.py                 | #29364 | @carson_anderson |
 | salt/modules/win_autoruns.py         | | |
 | salt/modules/win_dacl.py             | | |
 | salt/modules/win_disk.py             | | |
@@ -201,12 +201,12 @@ The beginner items consist of replacing all `return False` statements in the `__
 | salt/modules/win_ntp.py              | | |
 | salt/modules/win_path.py             | | |
 | salt/modules/win_pkg.py              | | |
-| salt/modules/win_powercfg.py         | https://github.com/saltstack/salt/pull/29375 | @daveneeley |
-| salt/modules/win_repo.py             | https://github.com/saltstack/salt/pull/29367 | @daveneeley |
+| salt/modules/win_powercfg.py         | #29375 | @daveneeley |
+| salt/modules/win_repo.py             | #29367 | @daveneeley |
 | salt/modules/win_servermanager.py    | | |
 | salt/modules/win_service.py          | | |
 | salt/modules/win_shadow.py           | | |
-| salt/modules/win_status.py           | https://github.com/saltstack/salt/pull/29399 | @jfindlay |
+| salt/modules/win_status.py           | #29399 | @jfindlay |
 | salt/modules/win_system.py           | | |
 | salt/modules/win_task.py             | | |
 | salt/modules/win_timezone.py         | | |
@@ -216,8 +216,8 @@ The beginner items consist of replacing all `return False` statements in the `__
 | salt/modules/xapi.py                 | | |
 | salt/modules/xmpp.py                 | | |
 | salt/modules/yumpkg.py               | | |
-| salt/modules/zfs.py                  | | @michaelcoyote |
-| salt/modules/zk_concurrency.py       | | @michaelcoyote |
-| salt/modules/znc.py                  | | @michaelcoyote |
-| salt/modules/zpool.py                | | @michaelcoyote |
-| salt/modules/zypper.py               | | @michaelcoyote |
+| salt/modules/zfs.py                  | #29464 | @michaelcoyote |
+| salt/modules/zk_concurrency.py       | #29464 | @michaelcoyote |
+| salt/modules/znc.py                  | #29464 | @michaelcoyote |
+| salt/modules/zpool.py                | #29464 | @michaelcoyote |
+| salt/modules/zypper.py               | #29464 | @michaelcoyote |
