@@ -207,7 +207,7 @@ The beginner items consist of replacing all `return False` statements in the `__
 | salt/modules/win_service.py          | | |
 | salt/modules/win_shadow.py           | | |
 | salt/modules/win_status.py           | #29399 | @jfindlay |
-| salt/modules/win_system.py           | | |
+| salt/modules/win_system.py           | | @michaelcoyote |
 | salt/modules/win_task.py             | | |
 | salt/modules/win_timezone.py         | | |
 | salt/modules/win_update.py           | | |
@@ -215,7 +215,7 @@ The beginner items consist of replacing all `return False` statements in the `__
 | salt/modules/win_wua.py              | | |
 | salt/modules/xapi.py                 | | |
 | salt/modules/xmpp.py                 | | |
-| salt/modules/yumpkg.py               | | |
+| salt/modules/yumpkg.py               | | @michaelcoyote |
 | salt/modules/zfs.py                  | #29464 | @michaelcoyote |
 | salt/modules/zk_concurrency.py       | #29464 | @michaelcoyote |
 | salt/modules/znc.py                  | #29464 | @michaelcoyote |
