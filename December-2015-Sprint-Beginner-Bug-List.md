@@ -213,9 +213,9 @@ The beginner items consist of replacing all `return False` statements in the `__
 | salt/modules/win_update.py           | | @michaelcoyote |
 | salt/modules/win_useradd.py          | | @michaelcoyote |
 | salt/modules/win_wua.py              | | @michaelcoyote |
-| salt/modules/xapi.py                 | | @michaelcoyote |
-| salt/modules/xmpp.py                 | | @michaelcoyote |
-| salt/modules/yumpkg.py               | | @michaelcoyote |
+| salt/modules/xapi.py                 | #29508 | @michaelcoyote |
+| salt/modules/xmpp.py                 | #29508 | @michaelcoyote |
+| salt/modules/yumpkg.py               | #29508 | @michaelcoyote |
 | salt/modules/zfs.py                  | #29464 | @michaelcoyote |
 | salt/modules/zk_concurrency.py       | #29464 | @michaelcoyote |
 | salt/modules/znc.py                  | #29464 | @michaelcoyote |
