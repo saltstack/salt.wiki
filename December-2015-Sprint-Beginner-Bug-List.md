@@ -12,7 +12,7 @@ The beginner items consist of replacing all `return False` statements in the `__
 | salt/modules/augeas_cfg.py           | #29355 | @spuder |
 | salt/modules/aws_sqs.py              | #29368 | @syedali |
 | salt/modules/bamboohr.py             | #29432 | @brendan-rius |
-| salt/modules/bluez.py                | | |
+| salt/modules/bluez.py                | #29668 | @abednarik |
 | salt/modules/boto_asg.py             | | |
 | salt/modules/boto_cfn.py             | #29368 | @syedali |
 | salt/modules/boto_cloudwatch.py      | #28624 | @hyn-salt |
@@ -31,11 +31,11 @@ The beginner items consist of replacing all `return False` statements in the `__
 | salt/modules/brew.py                 | | |
 | salt/modules/bridge.py               | | |
 | salt/modules/cassandra_cql.py        | | |
-| salt/modules/cassandra.py            | | |
+| salt/modules/cassandra.py            | #29672 | @abednarik |
 | salt/modules/chassis.py              | | |
 | salt/modules/chef.py                 | #29354 | @spuder |
 | salt/modules/chocolatey.py           | #29356 | @spuder |
-| salt/modules/cloud.py                | | |
+| salt/modules/cloud.py                | #29663 | @abednarik |
 | salt/modules/cpan.py                 | #29357 | @carsonoid|
 | salt/modules/cron.py                 | #29360 | @indrgun |
 | salt/modules/cyg.py                  | | |
