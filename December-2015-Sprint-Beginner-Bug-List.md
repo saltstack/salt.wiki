@@ -30,7 +30,7 @@ The beginner items consist of replacing all `return False` statements in the `__
 | salt/modules/boto_vpc.py             | | |
 | salt/modules/brew.py                 | | |
 | salt/modules/bridge.py               | | |
-| salt/modules/cassandra_cql.py        | | |
+| salt/modules/cassandra_cql.py        | #29671 | @abednarik |
 | salt/modules/cassandra.py            | #29672 | @abednarik |
 | salt/modules/chassis.py              | | |
 | salt/modules/chef.py                 | #29354 | @spuder |
@@ -40,13 +40,13 @@ The beginner items consist of replacing all `return False` statements in the `__
 | salt/modules/cron.py                 | #29360 | @indrgun |
 | salt/modules/cyg.py                  | | |
 | salt/modules/darwin_pkgutil.py       | | |
-| salt/modules/ddns.py                 | | |
-| salt/modules/deb_apache.py           | | |
+| salt/modules/ddns.py                 | #29677 | @abednarik |
+| salt/modules/deb_apache.py           | #29679 | @abednarik |
 | salt/modules/debbuild.py             | | |
 | salt/modules/debconfmod.py           | | |
 | salt/modules/debian_ip.py            | | |
 | salt/modules/debian_service.py       | | |
-| salt/modules/deb_postgres.py         | | |
+| salt/modules/deb_postgres.py         | #29680 | @abednarik |
 | salt/modules/disk.py                 | #29361 | @daveneeley |
 | salt/modules/dnsmasq.py              | | |
 | salt/modules/dockerio.py             | | |
