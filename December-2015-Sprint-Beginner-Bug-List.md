@@ -125,7 +125,7 @@ The beginner items consist of replacing all `return False` statements in the `__
 | salt/modules/pkgin.py                | | |
 | salt/modules/pkgng.py                | | |
 | salt/modules/pkgutil.py              | | |
-| salt/modules/portage_config.py       | | |
+| salt/modules/portage_config.py       | #29696 | @abednarik |
 | salt/modules/postfix.py              | #29478 | @tbaker57 |
 | salt/modules/postgres.py             | | |
 | salt/modules/poudriere.py            | | |
