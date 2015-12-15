@@ -128,9 +128,9 @@ The beginner items consist of replacing all `return False` statements in the `__
 | salt/modules/pkgutil.py              | | |
 | salt/modules/portage_config.py       | #29696 | @abednarik |
 | salt/modules/postfix.py              | #29478 | @tbaker57 |
-| salt/modules/postgres.py             | | |
-| salt/modules/poudriere.py            | | |
-| salt/modules/powerpath.py            | | |
+| salt/modules/postgres.py             | | @michaelcoyote |
+| salt/modules/poudriere.py            | | @michaelcoyote |
+| salt/modules/powerpath.py            | | @michaelcoyote |
 | salt/modules/ps.py                   | #29478 | @tbaker57 |
 | salt/modules/puppet.py               | | |
 | salt/modules/pw_user.py              | #29478 | @tbaker57 |
@@ -204,9 +204,9 @@ The beginner items consist of replacing all `return False` statements in the `__
 | salt/modules/win_pkg.py              | | |
 | salt/modules/win_powercfg.py         | #29375 | @daveneeley |
 | salt/modules/win_repo.py             | #29367 | @daveneeley |
-| salt/modules/win_servermanager.py    | | |
-| salt/modules/win_service.py          | | |
-| salt/modules/win_shadow.py           | | |
+| salt/modules/win_servermanager.py    | | @michaelcoyote |
+| salt/modules/win_service.py          | | @michaelcoyote |
+| salt/modules/win_shadow.py           | | @michaelcoyote |
 | salt/modules/win_status.py           | #29399 | @jfindlay |
 | salt/modules/win_system.py           | #29615 | @michaelcoyote |
 | salt/modules/win_task.py             | #29615 | @michaelcoyote |
