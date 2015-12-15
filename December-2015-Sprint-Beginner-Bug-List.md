@@ -208,12 +208,12 @@ The beginner items consist of replacing all `return False` statements in the `__
 | salt/modules/win_service.py          | | |
 | salt/modules/win_shadow.py           | | |
 | salt/modules/win_status.py           | #29399 | @jfindlay |
-| salt/modules/win_system.py           | | @michaelcoyote |
-| salt/modules/win_task.py             | | @michaelcoyote |
-| salt/modules/win_timezone.py         | | @michaelcoyote |
-| salt/modules/win_update.py           | | @michaelcoyote |
-| salt/modules/win_useradd.py          | | @michaelcoyote |
-| salt/modules/win_wua.py              | | @michaelcoyote |
+| salt/modules/win_system.py           | #29615 | @michaelcoyote |
+| salt/modules/win_task.py             | #29615 | @michaelcoyote |
+| salt/modules/win_timezone.py         | #29615 | @michaelcoyote |
+| salt/modules/win_update.py           | #29509 | @michaelcoyote |
+| salt/modules/win_useradd.py          | #29509 | @michaelcoyote |
+| salt/modules/win_wua.py              | #29509 | @michaelcoyote |
 | salt/modules/xapi.py                 | #29508 | @michaelcoyote |
 | salt/modules/xmpp.py                 | #29508 | @michaelcoyote |
 | salt/modules/yumpkg.py               | #29508 | @michaelcoyote |
