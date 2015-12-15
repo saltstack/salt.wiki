@@ -96,6 +96,7 @@ The beginner items consist of replacing all `return False` statements in the `__
 | salt/modules/mac_user.py             | | @Darien |
 | salt/modules/makeconf.py             | | |
 | salt/modules/mdadm.py                | | |
+| salt/modules/marathon.py             | #29704 | @abednarik |
 | salt/modules/mod_random.py           | | |
 | salt/modules/mongodb.py              | | |
 | salt/modules/monit.py                | | |
