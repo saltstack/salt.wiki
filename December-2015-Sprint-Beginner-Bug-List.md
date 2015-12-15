@@ -90,7 +90,7 @@ The beginner items consist of replacing all `return False` statements in the `__
 | salt/modules/logadm.py               | | |
 | salt/modules/logrotate.py            | | |
 | salt/modules/lvs.py                  | | |
-| salt/modules/lxc.py                  | | |
+| salt/modules/lxc.py                  | #29695 | @abednarik|
 | salt/modules/mac_group.py            | | |
 | salt/modules/macports.py             | | |
 | salt/modules/mac_user.py             | | @Darien |
