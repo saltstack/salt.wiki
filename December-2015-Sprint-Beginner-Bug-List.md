@@ -192,10 +192,10 @@ The beginner items consist of replacing all `return False` statements in the `__
 | salt/modules/virt.py                 | #29364 | @carson_anderson |
 | salt/modules/win_autoruns.py         | | |
 | salt/modules/win_dacl.py             | | |
-| salt/modules/win_disk.py             | | |
-| salt/modules/win_dns_client.py       | | |
-| salt/modules/win_file.py             | | |
-| salt/modules/win_firewall.py         | | |
+| salt/modules/win_disk.py             | #29763 | @abednarik |
+| salt/modules/win_dns_client.py       | #29762 | @abednarik |
+| salt/modules/win_file.py             | #29761 | @abednarik |
+| salt/modules/win_firewall.py         | #29760 | @abednarik |
 | salt/modules/win_groupadd.py         | #29750 | @abednarik |
 | salt/modules/win_ip.py               | #29749 | @abednarik |
 | salt/modules/win_network.py          | #29748 | @abednarik |
