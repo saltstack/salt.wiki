@@ -196,16 +196,16 @@ The beginner items consist of replacing all `return False` statements in the `__
 | salt/modules/win_dns_client.py       | | |
 | salt/modules/win_file.py             | | |
 | salt/modules/win_firewall.py         | | |
-| salt/modules/win_groupadd.py         | | |
-| salt/modules/win_ip.py               | | |
-| salt/modules/win_network.py          | | |
-| salt/modules/win_ntp.py              | | |
-| salt/modules/win_path.py             | | |
-| salt/modules/win_pkg.py              | | |
+| salt/modules/win_groupadd.py         | #29750 | @abednarik |
+| salt/modules/win_ip.py               | #29749 | @abednarik |
+| salt/modules/win_network.py          | #29748 | @abednarik |
+| salt/modules/win_ntp.py              | #29747 | @abednarik |
+| salt/modules/win_path.py             | #29746 | @abednarik |
+| salt/modules/win_pkg.py              | #29745 | @abednarik |
 | salt/modules/win_powercfg.py         | #29375 | @daveneeley |
 | salt/modules/win_repo.py             | #29367 | @daveneeley |
 | salt/modules/win_servermanager.py    | | @michaelcoyote |
-| salt/modules/win_service.py          | | @michaelcoyote |
+| salt/modules/win_service.py          | #29739 | @abednarik |
 | salt/modules/win_shadow.py           | | @michaelcoyote |
 | salt/modules/win_status.py           | #29399 | @jfindlay |
 | salt/modules/win_system.py           | #29615 | @michaelcoyote |
