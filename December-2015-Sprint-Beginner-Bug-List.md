@@ -190,8 +190,8 @@ The beginner items consist of replacing all `return False` statements in the `__
 | salt/modules/varnish.py              | | |
 | salt/modules/vbox_guest.py           | | |
 | salt/modules/virt.py                 | #29364 | @carson_anderson |
-| salt/modules/win_autoruns.py         | | |
-| salt/modules/win_dacl.py             | | |
+| salt/modules/win_autoruns.py         | #29788 | @abednarik |
+| salt/modules/win_dacl.py             | #29787 | @abednarik |
 | salt/modules/win_disk.py             | #29763 | @abednarik |
 | salt/modules/win_dns_client.py       | #29762 | @abednarik |
 | salt/modules/win_file.py             | #29761 | @abednarik |
