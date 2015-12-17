@@ -60,6 +60,7 @@ The beginner items consist of replacing all `return False` statements in the `__
 | salt/modules/file.py                 | | |
 | salt/modules/firewalld.py            | | |
 | salt/modules/freebsdpkg.py           | | |
+| salt/modules/freebsdkmod.py          | #29802 | @abednarik |
 | salt/modules/freebsdservice.py       | | |
 | salt/modules/gentoolkitmod.py        | | |
 | salt/modules/gentoo_service.py       | | |
@@ -120,7 +121,7 @@ The beginner items consist of replacing all `return False` statements in the `__
 | salt/modules/openstack_config.py     | | |
 | salt/modules/osquery.py              | | |
 | salt/modules/osxdesktop.py           | | |
-| salt/modules/pacman.py               | | |
+| salt/modules/pacman.py               | #29801 | @abednarik |
 | salt/modules/pam.py                  | | |
 | salt/modules/parted.py               | | |
 | salt/modules/pkgin.py                | | |
