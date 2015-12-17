@@ -176,9 +176,9 @@ The beginner items consist of replacing all `return False` statements in the `__
 | salt/modules/sysbench.py             | | |
 | salt/modules/sysrc.py                | | |
 | salt/modules/systemd.py              | | |
-| salt/modules/system_profiler.py      | | |
-| salt/modules/system.py               | | |
-| salt/modules/test_virtual.py         | | |
+| salt/modules/system_profiler.py      | #29793 | @abednarik |
+| salt/modules/system.py               | #29792 | @abednarik |
+| salt/modules/test_virtual.py         | #29791 | @abednarik |
 | salt/modules/timezone.py             | | |
 | salt/modules/tls.py                  | | |
 | salt/modules/tomcat.py               | #29478 | @tbaker57 |
