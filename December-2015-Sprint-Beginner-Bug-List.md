@@ -66,7 +66,8 @@ The beginner items consist of replacing all `return False` statements in the `__
 | salt/modules/freebsdports.py         | #29823 | @abednarik |
 | salt/modules/freebsd_sysctl.py       | #29821 | @abednarik |
 | salt/modules/gentoolkitmod.py        | | |
-| salt/modules/gentoo_service.py       | | |
+| salt/modules/gentoo_service.py       | #29844 | @abednarik |
+| salt/modules/github.py               | #29845 | @abednarik |
 | salt/modules/glance.py               | | |
 | salt/modules/gnomedesktop.py         | | |
 | salt/modules/gpg.py                  | | |
