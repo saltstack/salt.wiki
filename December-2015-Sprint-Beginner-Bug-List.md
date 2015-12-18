@@ -30,6 +30,7 @@ The beginner items consist of replacing all `return False` statements in the `__
 | salt/modules/boto_vpc.py             | | |
 | salt/modules/brew.py                 | | |
 | salt/modules/bridge.py               | | |
+| salt/modules/bsd_shadow.py           | #29848 | @abednarik |
 | salt/modules/cassandra_cql.py        | #29671 | @abednarik |
 | salt/modules/cassandra.py            | #29672 | @abednarik |
 | salt/modules/chassis.py              | | |
