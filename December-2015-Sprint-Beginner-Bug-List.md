@@ -41,6 +41,7 @@ The beginner items consist of replacing all `return False` statements in the `__
 | salt/modules/cron.py                 | #29360 | @indrgun |
 | salt/modules/cyg.py                  | | |
 | salt/modules/darwin_pkgutil.py       | | |
+| salt/modules/darwin_sysctl.py        | #29849 | @abednarik |
 | salt/modules/ddns.py                 | #29677 | @abednarik |
 | salt/modules/deb_apache.py           | #29679 | @abednarik |
 | salt/modules/debbuild.py             | | |
