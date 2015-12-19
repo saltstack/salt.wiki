@@ -190,7 +190,8 @@ The beginner items consist of replacing all `return False` statements in the `__
 | salt/modules/timezone.py             | | |
 | salt/modules/tls.py                  | | |
 | salt/modules/tomcat.py               | #29478 | @tbaker57 |
-| salt/modules/tuned.py                | | |
+| salt/modules/trafficserver.py        | #29865 | @abednarik |
+| salt/modules/tuned.py                | #29865 | |
 | salt/modules/twilio_notify.py        | | |
 | salt/modules/upstart.py              | | |
 | salt/modules/useradd.py              | #29478 | @tbaker57 |
@@ -206,6 +207,7 @@ The beginner items consist of replacing all `return False` statements in the `__
 | salt/modules/win_firewall.py         | #29760 | @abednarik |
 | salt/modules/win_groupadd.py         | #29750 | @abednarik |
 | salt/modules/win_ip.py               | #29749 | @abednarik |
+| salt/modules/win_iis.py              | #29864 | @abednarik |
 | salt/modules/win_network.py          | #29748 | @abednarik |
 | salt/modules/win_ntp.py              | #29747 | @abednarik |
 | salt/modules/win_path.py             | #29746 | @abednarik |
@@ -214,7 +216,7 @@ The beginner items consist of replacing all `return False` statements in the `__
 | salt/modules/win_repo.py             | #29367 | @daveneeley |
 | salt/modules/win_servermanager.py    | | @michaelcoyote |
 | salt/modules/win_service.py          | #29739 | @abednarik |
-| salt/modules/win_shadow.py           | | @michaelcoyote |
+| salt/modules/win_shadow.py           | #29863 | @abednarik |
 | salt/modules/win_status.py           | #29399 | @jfindlay |
 | salt/modules/win_system.py           | #29615 | @michaelcoyote |
 | salt/modules/win_task.py             | #29615 | @michaelcoyote |
