@@ -7,33 +7,35 @@ The beginner items consist of replacing all `return False` statements in the `__
 | salt/modules/alternatives.py         | #29351 | @jfindlay |
 | salt/modules/apache.py               | #29352 | @brian_simons |
 | salt/modules/aptpkg.py               | #29362 | @SyedAli |
-| salt/modules/archive.py              | | @SyedAli |
+| salt/modules/archive.py              | Done   | @SyedAli |
 | salt/modules/at.py                   | #29368 | @SyedAli |
 | salt/modules/augeas_cfg.py           | #29355 | @spuder |
 | salt/modules/aws_sqs.py              | #29368 | @syedali |
 | salt/modules/bamboohr.py             | #29432 | @brendan-rius |
+| salt/modules/bigip.py                | #29878 | @abednarik |
 | salt/modules/bluez.py                | #29668 | @abednarik |
-| salt/modules/boto_asg.py             | | |
+| salt/modules/boto_asg.py             | Done   | |
 | salt/modules/boto_cfn.py             | #29368 | @syedali |
 | salt/modules/boto_cloudwatch.py      | #28624 | @hyn-salt |
 | salt/modules/boto_dynamodb.py        | #29368 | @syedali |
 | salt/modules/boto_ec2.py             | #29415 | @michaelcoyote |
 | salt/modules/boto_elasticache.py     | #29368 | @sysedali |
 | salt/modules/boto_elb.py             | #29436 | @michaelcoyote |
-| salt/modules/boto_iam.py             | | |
-| salt/modules/boto_kms.py             | | |
-| salt/modules/boto_rds.py             | | |
-| salt/modules/boto_route53.py         | | |
-| salt/modules/boto_secgroup.py        | | |
-| salt/modules/boto_sns.py             | | |
-| salt/modules/boto_sqs.py             | | |
-| salt/modules/boto_vpc.py             | | |
-| salt/modules/brew.py                 | | |
-| salt/modules/bridge.py               | | |
+| salt/modules/boto_iam.py             | Done   | |
+| salt/modules/boto_kms.py             | Done   | |
+| salt/modules/boto_lambda.py          | | |
+| salt/modules/boto_rds.py             | Done   | |
+| salt/modules/boto_route53.py         | Done   | |
+| salt/modules/boto_secgroup.py        | Done   | |
+| salt/modules/boto_sns.py             | Done   | |
+| salt/modules/boto_sqs.py             | Done   | |
+| salt/modules/boto_vpc.py             | Done   | |
+| salt/modules/brew.py                 | Done   | |
+| salt/modules/bridge.py               | Done   | |
 | salt/modules/bsd_shadow.py           | #29848 | @abednarik |
 | salt/modules/cassandra_cql.py        | #29671 | @abednarik |
 | salt/modules/cassandra.py            | #29672 | @abednarik |
-| salt/modules/chassis.py              | | |
+| salt/modules/chassis.py              | #29879 | @abednarik |
 | salt/modules/chef.py                 | #29354 | @spuder |
 | salt/modules/chocolatey.py           | #29356 | @spuder |
 | salt/modules/cloud.py                | #29663 | @abednarik |
@@ -105,6 +107,7 @@ The beginner items consist of replacing all `return False` statements in the `__
 | salt/modules/makeconf.py             | | |
 | salt/modules/mdadm.py                | | |
 | salt/modules/marathon.py             | #29704 | @abednarik |
+| salt/modules/memcached.py            | #29877 | @abednarik |
 | salt/modules/mod_random.py           | #29705 | @abednarik |
 | salt/modules/mongodb.py              | | |
 | salt/modules/monit.py                | | |
