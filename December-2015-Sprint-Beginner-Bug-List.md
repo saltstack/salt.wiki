@@ -171,7 +171,8 @@ The beginner items consist of replacing all `return False` statements in the `__
 | salt/modules/smtp.py                 | #29366 | @AsocPro |
 | salt/modules/solarisips.py           | | |
 | salt/modules/solarispkg.py           | | |
-| salt/modules/solaris_shadow.py       | | |
+| salt/modules/solaris_shadow.py       | #29872 | @abednarik |
+| salt/modules/solaris_user.py         | #29873 | @abednarik |
 | salt/modules/solr.py                 | | |
 | salt/modules/splunk_search.py        | | |
 | salt/modules/sqlite3.py              | | |
