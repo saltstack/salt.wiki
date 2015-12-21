@@ -23,7 +23,7 @@ The beginner items consist of replacing all `return False` statements in the `__
 | salt/modules/boto_elb.py             | #29436 | @michaelcoyote |
 | salt/modules/boto_iam.py             | Done   | |
 | salt/modules/boto_kms.py             | Done   | |
-| salt/modules/boto_lambda.py          | | |
+| salt/modules/boto_lambda.py          | #29910 | @abednarik |
 | salt/modules/boto_rds.py             | Done   | |
 | salt/modules/boto_route53.py         | Done   | |
 | salt/modules/boto_secgroup.py        | Done   | |
@@ -41,8 +41,8 @@ The beginner items consist of replacing all `return False` statements in the `__
 | salt/modules/cloud.py                | #29663 | @abednarik |
 | salt/modules/cpan.py                 | #29357 | @carsonoid|
 | salt/modules/cron.py                 | #29360 | @indrgun |
-| salt/modules/cyg.py                  | | |
-| salt/modules/darwin_pkgutil.py       | | |
+| salt/modules/cyg.py                  | #29911 | @abednarik |
+| salt/modules/darwin_pkgutil.py       | #29913 | @abednarik |
 | salt/modules/darwin_sysctl.py        | #29849 | @abednarik |
 | salt/modules/ddns.py                 | #29677 | @abednarik |
 | salt/modules/deb_apache.py           | #29679 | @abednarik |
