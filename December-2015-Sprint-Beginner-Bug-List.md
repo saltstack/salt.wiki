@@ -51,6 +51,7 @@ The beginner items consist of replacing all `return False` statements in the `__
 | salt/modules/debian_ip.py            | | |
 | salt/modules/debian_service.py       | | |
 | salt/modules/deb_postgres.py         | #29680 | @abednarik |
+| salt/modules/dig.py                  | #29898 | @abednarik |
 | salt/modules/disk.py                 | #29361 | @daveneeley |
 | salt/modules/dnsmasq.py              | | |
 | salt/modules/dockerio.py             | | |
@@ -173,11 +174,12 @@ The beginner items consist of replacing all `return False` statements in the `__
 | salt/modules/smf.py                  | | |
 | salt/modules/smtp.py                 | #29366 | @AsocPro |
 | salt/modules/solarisips.py           | | |
-| salt/modules/solarispkg.py           | | |
+| salt/modules/solarispkg.py           | #29897 | @abeednarik |
 | salt/modules/solaris_shadow.py       | #29872 | @abednarik |
 | salt/modules/solaris_user.py         | #29873 | @abednarik |
 | salt/modules/solr.py                 | | |
-| salt/modules/splunk_search.py        | | |
+| salt/modules/splunk.py               | #29896 | @abednarik |
+| salt/modules/splunk_search.py        | Done   | |
 | salt/modules/sqlite3.py              | | |
 | salt/modules/ssh_package.py          | | |
 | salt/modules/ssh.py                  | #29359 | @slupers|
