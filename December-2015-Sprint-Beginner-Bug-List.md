@@ -175,6 +175,7 @@ The beginner items consist of replacing all `return False` statements in the `__
 | salt/modules/smbios.py               | | |
 | salt/modules/smf.py                  | | |
 | salt/modules/smtp.py                 | #29366 | @AsocPro |
+| salt/modules/softwareupdate.py       | #29958 | @abednarik |
 | salt/modules/solarisips.py           | | |
 | salt/modules/solarispkg.py           | #29897 | @abeednarik |
 | salt/modules/solaris_shadow.py       | #29872 | @abednarik |
