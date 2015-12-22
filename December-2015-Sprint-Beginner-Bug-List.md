@@ -46,10 +46,10 @@ The beginner items consist of replacing all `return False` statements in the `__
 | salt/modules/darwin_sysctl.py        | #29849 | @abednarik |
 | salt/modules/ddns.py                 | #29677 | @abednarik |
 | salt/modules/deb_apache.py           | #29679 | @abednarik |
-| salt/modules/debbuild.py             | | |
-| salt/modules/debconfmod.py           | | |
-| salt/modules/debian_ip.py            | | |
-| salt/modules/debian_service.py       | | |
+| salt/modules/debbuild.py             | #29927 | @abednarik |
+| salt/modules/debconfmod.py           | #29928 | @abednarik |
+| salt/modules/debian_ip.py            | #29929 | @abednarik |
+| salt/modules/debian_service.py       | #29930 | @abednarik |
 | salt/modules/deb_postgres.py         | #29680 | @abednarik |
 | salt/modules/dig.py                  | #29898 | @abednarik |
 | salt/modules/disk.py                 | #29361 | @daveneeley |
