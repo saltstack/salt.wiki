@@ -64,6 +64,8 @@ The beginner items consist of replacing all `return False` statements in the `__
 | salt/modules/eix.py                  | | |
 | salt/modules/elasticsearch.py        | #29358 | @spuder |
 | salt/modules/eselect.py              | | |
+| salt/modules/esxi.py                 | #29974 | @abednarik |
+| salt/modules/etcd_mod.py             | #29975 | @abednarik |
 | salt/modules/extfs.py                | | |
 | salt/modules/file.py                 | | |
 | salt/modules/firewalld.py            | | |
