@@ -88,8 +88,10 @@ The beginner items consist of replacing all `return False` statements in the `__
 | salt/modules/htpasswd.py             | | |
 | salt/modules/ilo.py                  | | |
 | salt/modules/influx.py               | | |
+| salt/modules/infoblox.py             | #29979 | Qabednarik |
 | salt/modules/ipset.py                | | |
 | salt/modules/iptables.py             | | |
+| salt/modules/iwtools.py              | #29981 | Qabednarik |
 | salt/modules/jenkins.py              | #29847 | @abednarik |
 | salt/modules/junos.py                | #29378 | @Darien |
 | salt/modules/kerberos.py             | | |
