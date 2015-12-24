@@ -101,6 +101,7 @@ The beginner items consist of replacing all `return False` statements in the `__
 | salt/modules/layman.py               | | |
 | salt/modules/ldapmod.py              | #30000 | @abednarik |
 | salt/modules/linux_acl.py            | | |
+| salt/modules/linux_ip.py             | #30001 | @abednarik |
 | salt/modules/linux_lvm.py            | | |
 | salt/modules/linux_sysctl.py         | | |
 | salt/modules/locate.py               | | |
