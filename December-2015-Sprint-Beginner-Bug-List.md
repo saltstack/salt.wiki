@@ -126,11 +126,13 @@ The beginner items consist of replacing all `return False` statements in the `__
 | salt/modules/mysql.py                | | |
 | salt/modules/nagios.py               | | |
 | salt/modules/netbsdservice.py        | | |
+| salt/modules/netbsd_sysctl.py        | #30009 | @abednarik |
 | salt/modules/netscaler.py            | | |
 | salt/modules/network.py              | | |
 | salt/modules/nfs3.py                 | | |
 | salt/modules/nftables.py             | | |
 | salt/modules/nginx.py                | | |
+| salt/modules/nova.py                 | #30010 | @abednarik |
 | salt/modules/nspawn.py               | | |
 | salt/modules/omapi.py                | | |
 | salt/modules/openbsdpkg.py           | #29868 | @abednarik |
