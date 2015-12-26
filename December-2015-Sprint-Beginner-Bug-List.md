@@ -133,7 +133,7 @@ The beginner items consist of replacing all `return False` statements in the `__
 | salt/modules/nftables.py             | | |
 | salt/modules/nginx.py                | | |
 | salt/modules/nova.py                 | #30010 | @abednarik |
-| salt/modules/nspawn.py               | | |
+| salt/modules/nspawn.py               | #30011 | @abednarik |
 | salt/modules/omapi.py                | | |
 | salt/modules/openbsdpkg.py           | #29868 | @abednarik |
 | salt/modules/openbsdrcctl.py         | | |
