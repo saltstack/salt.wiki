@@ -79,7 +79,7 @@ The beginner items consist of replacing all `return False` statements in the `__
 | salt/modules/github.py               | #29845 | @abednarik |
 | salt/modules/glance.py               | | |
 | salt/modules/gnomedesktop.py         | | |
-| salt/modules/gpg.py                  | | |
+| salt/modules/gpg.py                  | #30023 | @abednarik |
 | salt/modules/groupadd.py             | | |
 | salt/modules/grub_legacy.py          | | |
 | salt/modules/guestfs.py              | | |
@@ -125,6 +125,7 @@ The beginner items consist of replacing all `return False` statements in the `__
 | salt/modules/munin.py                | | |
 | salt/modules/mysql.py                | | |
 | salt/modules/nagios.py               | | |
+| salt/modules/netaddress.py           | #30024 | @abednarik |
 | salt/modules/netbsdservice.py        | | |
 | salt/modules/netbsd_sysctl.py        | #30009 | @abednarik |
 | salt/modules/netscaler.py            | | |
