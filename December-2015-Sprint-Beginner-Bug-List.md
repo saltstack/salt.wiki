@@ -137,8 +137,8 @@ The beginner items consist of replacing all `return False` statements in the `__
 | salt/modules/nspawn.py               | #30011 | @abednarik |
 | salt/modules/omapi.py                | #30012 | @abednarik |
 | salt/modules/openbsdpkg.py           | #29868 | @abednarik |
-| salt/modules/openbsdrcctl.py         | | |
-| salt/modules/openbsdservice.py       | | |
+| salt/modules/openbsdrcctl.py         | #30040 | @abednarik |
+| salt/modules/openbsdservice.py       | #30039 | @abednarik |
 | salt/modules/openstack_config.py     | | |
 | salt/modules/openbsd_sysctl.py       | #29869 | @abednarik |
 | salt/modules/osquery.py              | | |
