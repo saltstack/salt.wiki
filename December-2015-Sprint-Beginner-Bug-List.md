@@ -144,7 +144,7 @@ The beginner items consist of replacing all `return False` statements in the `__
 | salt/modules/osquery.py              | | |
 | salt/modules/osxdesktop.py           | | |
 | salt/modules/pacman.py               | #29801 | @abednarik |
-| salt/modules/pam.py                  | | |
+| salt/modules/pam.py                  | #30058 | @abednari |
 | salt/modules/parted.py               | #30057 | @abednarik |
 | salt/modules/pkgin.py                | | |
 | salt/modules/pkgng.py                | #29899 | @abednarik |
