@@ -146,7 +146,7 @@ The beginner items consist of replacing all `return False` statements in the `__
 | salt/modules/pacman.py               | #29801 | @abednarik |
 | salt/modules/pam.py                  | #30058 | @abednari |
 | salt/modules/parted.py               | #30057 | @abednarik |
-| salt/modules/pkgin.py                | | |
+| salt/modules/pkgin.py                | #30085 | @abednarik |
 | salt/modules/pkgng.py                | #29899 | @abednarik |
 | salt/modules/pkgutil.py              | #29900 | @abednarik |
 | salt/modules/portage_config.py       | #29696 | @abednarik |
