@@ -23,6 +23,6 @@ The advanced items have been selected from issues having the [`Help Wanted`](htt
 | https://github.com/saltstack/salt/issues/28171 | | |
 | https://github.com/saltstack/salt/issues/28411 | | |
 | https://github.com/saltstack/salt/issues/28586 | | |
-| https://github.com/saltstack/salt/issues/28763 | | |
+| https://github.com/saltstack/salt/issues/28763 | #30082 | @abednarik |
 | https://github.com/saltstack/salt/issues/28973 | | |
 | https://github.com/saltstack/salt/issues/28974 | | |
