@@ -16,7 +16,7 @@ The advanced items have been selected from issues having the [`Help Wanted`](htt
 | https://github.com/saltstack/salt/issues/26358 | | |
 | https://github.com/saltstack/salt/issues/26474 | closed | @brian_simons |
 | https://github.com/saltstack/salt/issues/26685 | | |
-| https://github.com/saltstack/salt/issues/27056 | | |
+| https://github.com/saltstack/salt/issues/27056 | #29909 | @abednarik |
 | https://github.com/saltstack/salt/issues/27160 | | |
 | https://github.com/saltstack/salt/issues/27368 | | |
 | https://github.com/saltstack/salt/issues/27605 | | |
