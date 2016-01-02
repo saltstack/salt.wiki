@@ -158,6 +158,7 @@ The beginner items consist of replacing all `return False` statements in the `__
 | salt/modules/ps.py                   | #29478 | @tbaker57 |
 | salt/modules/puppet.py               | | |
 | salt/modules/pw_user.py              | #29478 | @tbaker57 |
+| salt/modules/pw_group.py             | #30122 | @abednarik |
 | salt/modules/qemu_img.py             | | |
 | salt/modules/qemu_nbd.py             | | |
 | salt/modules/quota.py                | #29478 | @tbaker57 |
