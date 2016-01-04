@@ -141,8 +141,10 @@ The beginner items consist of replacing all `return False` statements in the `__
 | salt/modules/openbsdservice.py       | #30039 | @abednarik |
 | salt/modules/openstack_config.py     | | |
 | salt/modules/openbsd_sysctl.py       | #29869 | @abednarik |
-| salt/modules/osquery.py              | | |
-| salt/modules/osxdesktop.py           | | |
+| salt/modules/opkg.py                 | #30136 | @abednarik |
+| salt/modules/oracle.py               | #30135 | @abednarik |
+| salt/modules/osquery.py              | #30137 | @abednarik |
+| salt/modules/osxdesktop.py           |  | |
 | salt/modules/pacman.py               | #29801 | @abednarik |
 | salt/modules/pam.py                  | #30058 | @abednari |
 | salt/modules/parted.py               | #30057 | @abednarik |
