@@ -54,7 +54,7 @@ The beginner items consist of replacing all `return False` statements in the `__
 | salt/modules/dig.py                  | #29898 | @abednarik |
 | salt/modules/disk.py                 | #29361 | @daveneeley |
 | salt/modules/dnsmasq.py              | Done   | |
-| salt/modules/dockerio.py             | | |
+| salt/modules/dockerio.py             | Done   | |
 | salt/modules/dockcompose.py          | #29955 | @abednarik |
 | salt/modules/dpkg.py                 | #29824 | @abednarik |
 | salt/modules/drac.py                 | | |
