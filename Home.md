@@ -1,4 +1,4 @@
-Official Salt Docs are not hosted here
+Official Salt Docs are not hosted here 
 
 Getting Started Tutorials:
 [https://docs.saltstack.com/en/getstarted/](https://docs.saltstack.com/en/getstarted/)
