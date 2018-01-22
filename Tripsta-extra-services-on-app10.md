@@ -14,6 +14,8 @@ The designers are using app10 in order to upload images for the newsletter hence
 
 **NOTE: If you try to view the files from another server, by accessing the aforementioned shared folder in gluster,you will noticed that the owner of the files is represented with numbers. That is the user_id. This is normal since the ```newsletter``` user is only present on app10 hence all other apps are not aware that the specific user_id translates to user ```newsletter```.**
 
+With the above setup, all designers are using ```sftp``` in order to transfer their files to the appropriate locations under the folder ```UPLOAD_HERE``` . If for any reasons we need to migrate this service to another application server we shall re configure according to the bullet points above.
+
 # **2. GDS Sales Report**
 
 
