@@ -57,9 +57,9 @@ The beginner items consist of replacing all `return False` statements in the `__
 | salt/modules/dockerio.py             | Done   | |
 | salt/modules/dockcompose.py          | #29955 | @abednarik |
 | salt/modules/dpkg.py                 | #29824 | @abednarik |
-| salt/modules/drac.py                 | | |
+| salt/modules/drac.py                 | | @pullit |
 | salt/modules/dsc.py                  | #29956 | @abednarik |
-| salt/modules/dracr.py                | | |
+| salt/modules/dracr.py                | | @pullit |
 | salt/modules/ebuild.py               | | |
 | salt/modules/eix.py                  | | |
 | salt/modules/elasticsearch.py        | #29358 | @spuder |
