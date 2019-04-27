@@ -4,16 +4,16 @@ The beginner items consist of replacing all `return False` statements in the `__
 
 | Execution Module                     | Pull Request URL | Assignee(s) |
 | ------------------------------------ | ---------------- | ----------- |
-| salt/modules/alternatives.py         | #29351 | @jfindlay |
-| salt/modules/apache.py               | #29352 | @brian_simons |
-| salt/modules/aptpkg.py               | #29362 | @SyedAli |
+| salt/modules/alternatives.py         | Done | @jfindlay |
+| salt/modules/apache.py               | Done | @SyedAli |
+| salt/modules/aptpkg.py               | Done | @SyedAli |
 | salt/modules/archive.py              | Done   | @SyedAli |
-| salt/modules/at.py                   | #29368 | @SyedAli |
-| salt/modules/augeas_cfg.py           | #29355 | @spuder |
-| salt/modules/aws_sqs.py              | #29368 | @syedali |
-| salt/modules/bamboohr.py             | #29432 | @brendan-rius |
-| salt/modules/bigip.py                | #29878 | @abednarik |
-| salt/modules/bluez.py                | #29668 | @abednarik |
+| salt/modules/at.py                   | Done | @SyedAli |
+| salt/modules/augeas_cfg.py           | Done | @spuder |
+| salt/modules/aws_sqs.py              | Done | @SyedAli |
+| salt/modules/bamboohr.py             | Done | @brendan-rius |
+| salt/modules/bigip.py                | Done | @abednarik |
+| salt/modules/bluez_bluetooth.py      | Done | @abednarik |
 | salt/modules/boto_asg.py             | Done   | |
 | salt/modules/boto_cfn.py             | #29368 | @syedali |
 | salt/modules/boto_cloudwatch.py      | #28624 | @hyn-salt |
@@ -57,200 +57,201 @@ The beginner items consist of replacing all `return False` statements in the `__
 | salt/modules/dockerio.py             | Done   | |
 | salt/modules/dockcompose.py          | #29955 | @abednarik |
 | salt/modules/dpkg.py                 | #29824 | @abednarik |
-| salt/modules/drac.py                 | | @pullit |
+| salt/modules/drac.py                 | Done | @tbaker57 |
 | salt/modules/dsc.py                  | #29956 | @abednarik |
-| salt/modules/dracr.py                | | @pullit |
-| salt/modules/ebuild.py               | | |
-| salt/modules/eix.py                  | | |
-| salt/modules/elasticsearch.py        | #29358 | @spuder |
-| salt/modules/eselect.py              | | |
-| salt/modules/esxi.py                 | #29974 | @abednarik |
-| salt/modules/etcd_mod.py             | #29975 | @abednarik |
-| salt/modules/extfs.py                | | |
-| salt/modules/file.py                 | | |
-| salt/modules/firewalld.py            | | |
-| salt/modules/freebsdpkg.py           | | |
-| salt/modules/freebsdkmod.py          | #29802 | @abednarik |
-| salt/modules/freebsdjaile.py         | #29822 | @abednarik |
-| salt/modules/freebsdports.py         | #29823 | @abednarik |
-| salt/modules/freebsd_sysctl.py       | #29821 | @abednarik |
-| salt/modules/gentoolkitmod.py        | | |
-| salt/modules/gentoo_service.py       | #29844 | @abednarik |
-| salt/modules/github.py               | #29845 | @abednarik |
-| salt/modules/glance.py               | | |
-| salt/modules/gnomedesktop.py         | | |
-| salt/modules/gpg.py                  | #30023 | @abednarik |
-| salt/modules/groupadd.py             | | |
-| salt/modules/grub_legacy.py          | | |
-| salt/modules/guestfs.py              | | |
-| salt/modules/hadoop.py               | | |
-| salt/modules/haproxyconn.py          | | |
-| salt/modules/htpasswd.py             | | |
-| salt/modules/ilo.py                  | | |
-| salt/modules/influx.py               | | |
-| salt/modules/infoblox.py             | #29979 | Qabednarik |
-| salt/modules/ipset.py                | | |
-| salt/modules/iptables.py             | | |
-| salt/modules/iwtools.py              | #29981 | Qabednarik |
-| salt/modules/jenkins.py              | #29847 | @abednarik |
-| salt/modules/junos.py                | #29378 | @Darien |
-| salt/modules/kerberos.py             | | |
-| salt/modules/keyboard.py             | | |
-| salt/modules/keystone.py             | | |
-| salt/modules/launchctl.py            | | |
-| salt/modules/layman.py               | | |
-| salt/modules/ldapmod.py              | #30000 | @abednarik |
-| salt/modules/linux_acl.py            | | |
-| salt/modules/linux_ip.py             | #30001 | @abednarik |
-| salt/modules/linux_lvm.py            | | |
-| salt/modules/linux_sysctl.py         | | |
-| salt/modules/locate.py               | | |
-| salt/modules/logadm.py               | | |
-| salt/modules/logrotate.py            | | |
-| salt/modules/lvs.py                  | | |
-| salt/modules/lxc.py                  | #29695 | @abednarik|
-| salt/modules/mac_group.py            | | |
-| salt/modules/macports.py             | | |
-| salt/modules/mac_user.py             | | @Darien |
-| salt/modules/makeconf.py             | | |
-| salt/modules/mdadm.py                | | |
-| salt/modules/marathon.py             | #29704 | @abednarik |
-| salt/modules/memcached.py            | #29877 | @abednarik |
-| salt/modules/mod_random.py           | #29705 | @abednarik |
-| salt/modules/mongodb.py              | | |
-| salt/modules/monit.py                | | |
-| salt/modules/moosefs.py              | | |
-| salt/modules/mount.py                | | @dn3ff |
-| salt/modules/mssql.py                | | |
-| salt/modules/munin.py                | | |
-| salt/modules/mysql.py                | | |
-| salt/modules/nagios.py               | | |
-| salt/modules/netaddress.py           | #30024 | @abednarik |
-| salt/modules/netbsdservice.py        | | |
-| salt/modules/netbsd_sysctl.py        | #30009 | @abednarik |
-| salt/modules/netscaler.py            | | |
-| salt/modules/network.py              | | |
-| salt/modules/nfs3.py                 | | |
-| salt/modules/nftables.py             | | |
-| salt/modules/nginx.py                | | @animcogn |
-| salt/modules/nova.py                 | #30010 | @abednarik |
-| salt/modules/nspawn.py               | #30011 | @abednarik |
-| salt/modules/omapi.py                | #30012 | @abednarik |
-| salt/modules/openbsdpkg.py           | #29868 | @abednarik |
-| salt/modules/openbsdrcctl.py         | #30040 | @abednarik |
-| salt/modules/openbsdservice.py       | #30039 | @abednarik |
-| salt/modules/openstack_config.py     | | |
-| salt/modules/openbsd_sysctl.py       | #29869 | @abednarik |
-| salt/modules/opkg.py                 | #30136 | @abednarik |
-| salt/modules/oracle.py               | #30135 | @abednarik |
-| salt/modules/osquery.py              | #30137 | @abednarik |
-| salt/modules/osxdesktop.py           |  | |
-| salt/modules/pacman.py               | #29801 | @abednarik |
-| salt/modules/pam.py                  | #30058 | @abednari |
-| salt/modules/parted.py               | #30057 | @abednarik |
-| salt/modules/pecl.py                 | #30105 | @abednarik |
-| salt/modules/pkgin.py                | #30085 | @abednarik |
-| salt/modules/pkgng.py                | #29899 | @abednarik |
-| salt/modules/pkgutil.py              | #29900 | @abednarik |
-| salt/modules/portage_config.py       | #29696 | @abednarik |
-| salt/modules/postfix.py              | #29478 | @tbaker57 |
-| salt/modules/postgres.py             | | @michaelcoyote |
-| salt/modules/poudriere.py            | | @michaelcoyote |
-| salt/modules/powerpath.py            | | @michaelcoyote |
-| salt/modules/ps.py                   | #29478 | @tbaker57 |
-| salt/modules/puppet.py               | | |
-| salt/modules/pw_user.py              | #29478 | @tbaker57 |
-| salt/modules/pw_group.py             | #30122 | @abednarik |
-| salt/modules/qemu_img.py             | | |
-| salt/modules/qemu_nbd.py             | | |
-| salt/modules/quota.py                | #29478 | @tbaker57 |
-| salt/modules/rallydev.py             | | |
-| salt/modules/rbenv.py                | | |
-| salt/modules/rdp.py                  | #29373 | @daveneeley |
-| salt/modules/redismod.py             | | |
-| salt/modules/reg.py                  | | |
-| salt/modules/rest_package.py         | | |
-| salt/modules/rest_service.py         | | |
-| salt/modules/rh_ip.py                | #29478 | @tbaker57 |
-| salt/modules/rh_service.py           | #29454 | @jfindlay |
-| salt/modules/riak.py                 | | |
-| salt/modules/rpmbuild.py             | | |
-| salt/modules/rpm.py                  | | |
-| salt/modules/saltcloudmod.py         | | |
-| salt/modules/selinux.py              | #29377 | @AsocPro |
-| salt/modules/sensors.py              | #29370 | @AsocPro |
-| salt/modules/serverdensity_device.py | #29374 | @AsocPro |
-| salt/modules/service.py              | #29363 | @AsocPro |
-| salt/modules/smartos_imgadm.py       | | |
-| salt/modules/smartos_virt.py         | | |
-| salt/modules/smartos_vmadm.py        | | |
-| salt/modules/smbios.py               | | |
-| salt/modules/smf.py                  | | |
-| salt/modules/smtp.py                 | #29366 | @AsocPro |
-| salt/modules/softwareupdate.py       | #29958 | @abednarik |
-| salt/modules/solarisips.py           | | |
-| salt/modules/solarispkg.py           | #29897 | @abeednarik |
-| salt/modules/solaris_shadow.py       | #29872 | @abednarik |
-| salt/modules/solaris_user.py         | #29873 | @abednarik |
-| salt/modules/solr.py                 | | |
-| salt/modules/splunk.py               | #29896 | @abednarik |
-| salt/modules/splunk_search.py        | Done   | |
-| salt/modules/sqlite3.py              | | |
-| salt/modules/ssh_package.py          | | |
-| salt/modules/ssh.py                  | #29359 | @slupers|
-| salt/modules/ssh_service.py          | #29478 | @tbaker57 |
-| salt/modules/status.py               | | |
-| salt/modules/stormpath.py            | | |
-| salt/modules/sudo.py                 | | |
-| salt/modules/svn.py                  | | |
-| salt/modules/sysbench.py             | | |
-| salt/modules/sysrc.py                | | |
-| salt/modules/systemd.py              | | |
-| salt/modules/system_profiler.py      | #29793 | @abednarik |
-| salt/modules/system.py               | #29792 | @abednarik |
-| salt/modules/test_virtual.py         | #29791 | @abednarik |
-| salt/modules/timezone.py             | | |
-| salt/modules/tls.py                  | | |
-| salt/modules/tomcat.py               | #29478 | @tbaker57 |
-| salt/modules/trafficserver.py        | #29865 | @abednarik |
-| salt/modules/tuned.py                | #29865 | |
-| salt/modules/twilio_notify.py        | | |
-| salt/modules/upstart.py              | | |
-| salt/modules/useradd.py              | #29478 | @tbaker57 |
-| salt/modules/uwsgi.py                | | |
-| salt/modules/varnish.py              | | |
-| salt/modules/vbox_guest.py           | | |
-| salt/modules/virt.py                 | #29364 | @carson_anderson |
-| salt/modules/win_autoruns.py         | #29788 | @abednarik |
-| salt/modules/win_dacl.py             | #29787 | @abednarik |
-| salt/modules/win_disk.py             | #29763 | @abednarik |
-| salt/modules/win_dns_client.py       | #29762 | @abednarik |
-| salt/modules/win_file.py             | #29761 | @abednarik |
-| salt/modules/win_firewall.py         | #29760 | @abednarik |
-| salt/modules/win_groupadd.py         | #29750 | @abednarik |
-| salt/modules/win_ip.py               | #29749 | @abednarik |
-| salt/modules/win_iis.py              | #29864 | @abednarik |
-| salt/modules/win_network.py          | #29748 | @abednarik |
-| salt/modules/win_ntp.py              | #29747 | @abednarik |
-| salt/modules/win_path.py             | #29746 | @abednarik |
-| salt/modules/win_pkg.py              | #29745 | @abednarik |
-| salt/modules/win_powercfg.py         | #29375 | @daveneeley |
-| salt/modules/win_repo.py             | #29367 | @daveneeley |
-| salt/modules/win_servermanager.py    | | @michaelcoyote |
-| salt/modules/win_service.py          | #29739 | @abednarik |
-| salt/modules/win_shadow.py           | #29863 | @abednarik |
-| salt/modules/win_status.py           | #29399 | @jfindlay |
-| salt/modules/win_system.py           | #29615 | @michaelcoyote |
-| salt/modules/win_task.py             | #29615 | @michaelcoyote |
-| salt/modules/win_timezone.py         | #29615 | @michaelcoyote |
-| salt/modules/win_update.py           | #29509 | @michaelcoyote |
-| salt/modules/win_useradd.py          | #29509 | @michaelcoyote |
-| salt/modules/win_wua.py              | #29509 | @michaelcoyote |
-| salt/modules/xapi.py                 | #29508 | @michaelcoyote |
-| salt/modules/xmpp.py                 | #29508 | @michaelcoyote |
-| salt/modules/yumpkg.py               | #29508 | @michaelcoyote |
-| salt/modules/zfs.py                  | #29464 | @michaelcoyote |
-| salt/modules/zk_concurrency.py       | #29464 | @michaelcoyote |
-| salt/modules/znc.py                  | #29464 | @michaelcoyote |
-| salt/modules/zpool.py                | #29464 | @michaelcoyote |
-| salt/modules/zypper.py               | #29464 | @michaelcoyote |
+| salt/modules/dracr.py                | Done | @tbaker57 |
+| salt/modules/ebuild.py               | Done | @tbaker57 |
+| salt/modules/eix.py                  | Done | @tbaker57 |
+| salt/modules/elasticsearch.py        | Done | @spuder |
+| salt/modules/eselect.py              | Done | @timhbaker |
+| salt/modules/esxi.py                 | Done | @abednarik |
+| salt/modules/etcd_mod.py             | Done | @abednarik |
+| salt/modules/extfs.py                | Done | @palehose |
+| salt/modules/file.py                 | Done | @palehose |
+| salt/modules/firewalld.py            | Done | @tbaker57 |
+| salt/modules/freebsdpkg.py           | Done | @tbaker57 |
+| salt/modules/freebsdkmod.py          | Done | @abednarik |
+| salt/modules/freebsdjail.py          | Done | @abednarik |
+| salt/modules/freebsdports.py         | Done | @abednarik |
+| salt/modules/freebsd_sysctl.py       | Done | @abednarik |
+| salt/modules/gentoolkitmod.py        | Done | @tbaker57 |
+| salt/modules/gentoo_service.py       | Done | @abednarik |
+| salt/modules/github.py               | Done | @abednarik |
+| salt/modules/glance.py               | Done | @tbaker57 |
+| salt/modules/gnomedesktop.py         | Done | @tbaker57 |
+| salt/modules/gpg.py                  | Done | @jfindlay, @palehose |
+| salt/modules/groupadd.py             | Done | @tbaker57 |
+| salt/modules/grub_legacy.py          | Done | @tbaker57 |
+| salt/modules/guestfs.py              | Done | @tbaker57 |
+| salt/modules/hadoop.py               | Done | @RocheD |
+| salt/modules/haproxyconn.py          | Done | @tbaker57 |
+| salt/modules/htpasswd.py             | Deprecated? | |
+| salt/modules/ilo.py                  | Done | @tbaker57 |
+| salt/modules/influxdb08mod.py        | Done | @tbaker57 |
+| salt/modules/influxdbmod.py          | Done | Wolodja, Wentland |
+| salt/modules/infoblox.py             | In Progress| @pullit |
+| salt/modules/ipset.py                | Done | @tbaker57 |
+| salt/modules/iptables.py             | Done | @tbaker57 |
+| salt/modules/iwtools.py              | Done | Hall, Joseph |
+| salt/modules/jenkinsmod.py           | Done | @terminalmage & @abednarik |
+| salt/modules/junos.py                | Done | @rsmekala |
+| salt/modules/kerberos.py             | Done | @tbaker57 |
+| salt/modules/keyboard.py             | Done | @tbaker57 |
+| salt/modules/keystone.py             | Done | @tbaker57 |
+| salt/modules/launchctl_service.py    | Done | @twangboy |
+| salt/modules/layman.py               | Done | @tbaker57 |
+| salt/modules/ldapmod.py              | Done | @abednarik |
+| salt/modules/linux_acl.py            | Done | @tbaker57 |
+| salt/modules/linux_ip.py             | Done | @abednarik |
+| salt/modules/linux_lvm.py            | Done | @tbaker57 |
+| salt/modules/linux_sysctl.py         | Done | @tbaker57 |
+| salt/modules/locate.py               | Done | @terminalmage |
+| salt/modules/logadm.py               | Done | @tbaker57 |
+| salt/modules/logrotate.py            | Done | @terminalmage |
+| salt/modules/lvs.py                  | Done | @tbaker57 |
+| salt/modules/lxc.py                  | Done | @abednarik |
+| salt/modules/mac_group.py            | Done | @tbaker57 |
+| salt/modules/macports.py             | Deprecated? | |
+| salt/modules/mac_user.py             | In Progress | @pullit |
+| salt/modules/makeconf.py             | Done | @tbaker57 |
+| salt/modules/mdadm_raid.py           | Done | @tbaker57 |
+| salt/modules/marathon.py             | Done | @terminalmage |
+| salt/modules/memcached.py            | Done | @abednarik |
+| salt/modules/mod_random.py           | Done | Algarvio, Pedro |
+| salt/modules/mongodb.py              | Done | @tbaker57 |
+| salt/modules/monit.py                | Done | @tbaker57 |
+| salt/modules/moosefs.py              | Done | @tbaker57 |
+| salt/modules/mount.py                | Done | @dn3ff |
+| salt/modules/mssql.py                | Done | @tbaker57 |
+| salt/modules/munin.py                | Done | @tbaker57 |
+| salt/modules/mysql.py                | In Progress | @pullit |
+| salt/modules/nagios.py               | Done | @tbaker57 |
+| salt/modules/netaddress.py           | Done | @abednarik |
+| salt/modules/netbsdservice.py        | Done | @tbaker57 |
+| salt/modules/netbsd_sysctl.py        | Done | @abednarik |
+| salt/modules/netscaler.py            | Done | @terminalmage |
+| salt/modules/network.py              | Done | @tbaker57 |
+| salt/modules/nfs3.py                 | Done | @tbaker57 |
+| salt/modules/nftables.py             | Done | @tbaker57 |
+| salt/modules/nginx.py                | Done | @tbaker57 |
+| salt/modules/nova.py                 | Done | @slivik |
+| salt/modules/nspawn.py               | Done | @abednarik |
+| salt/modules/omapi.py                | Done | @abednarik |
+| salt/modules/openbsdpkg.py           | Done | @abednarik |
+| salt/modules/openbsdrcctl_service.py | Done | @abednarik |
+| salt/modules/openbsdservice.py       | Done | @abednarik |
+| salt/modules/openstack_config.py     | In Progress | @pullit |
+| salt/modules/openbsd_sysctl.py       | Done | @do3meli |
+| salt/modules/opkg.py                 | Done | Austin, Alex |
+| salt/modules/oracle.py               | Done | @abednarik |
+| salt/modules/osquery.py              | Done | @twangboy |
+| salt/modules/osxdesktop.py           | Deprecated? | |
+| salt/modules/pacmanpkg.py            | Done | @abednarik |
+| salt/modules/pam.py                  | In Progress | @pullit |
+| salt/modules/parted_partition.py     | Done | @abednarik & Kruk, Piotr |
+| salt/modules/pecl.py                 | Done | @abednarik |
+| salt/modules/pkgin.py                | Done | Schrauen, Jorge |
+| salt/modules/pkgng.py                | Done | @abednarik |
+| salt/modules/pkgutil.py              | Done | @abednarik |
+| salt/modules/portage_config.py       | Done | @abednarik |
+| salt/modules/postfix.py              | Done | @tbaker57 |
+| salt/modules/postgres.py             | Done | Hosmer, Ben |
+| salt/modules/poudriere.py            | Done | @tbaker57 |
+| salt/modules/powerpath.py            | Done | @thatch45 |
+| salt/modules/ps.py                   | Done | @rallytime |
+| salt/modules/puppet.py               | Done | @rominf |
+| salt/modules/pw_user.py              | Done | @tbaker57 |
+| salt/modules/pw_group.py             | Done | @abednarik |
+| salt/modules/qemu_img.py             | Done | @tbaker57 |
+| salt/modules/qemu_nbd.py             | Done | @tbaker57 |
+| salt/modules/quota.py                | Done | @terminalmage |
+| salt/modules/rallydev.py             | Done | @tbaker57 |
+| salt/modules/rbenv.py                | Done | @tbaker57 |
+| salt/modules/rdp.py                  | Done | @daveneeley |
+| salt/modules/redismod.py             | Done | @tbaker57 |
+| salt/modules/reg.py                  | Done | @twangboy |
+| salt/modules/rest_pkg.py             | Done | @terminalmage |
+| salt/modules/rest_service.py         | Done | @terminalmage |
+| salt/modules/rh_ip.py                | Done | @tbaker57 |
+| salt/modules/rh_service.py           | Done | @xopher-mc |
+| salt/modules/riak.py                 | Done | @tbaker57 |
+| salt/modules/rpmbuild_pkgbuild.py    | Done | Murphy, David |
+| salt/modules/rpm_lowpkg.py           | Done | @tbaker57 |
+| salt/modules/saltcloudmod.py         | Done | @tbaker57 |
+| salt/modules/selinux.py              | Done | @AsocPro |
+| salt/modules/sensors.py              | Done | @AsocPro |
+| salt/modules/serverdensity_device.py | Done | @AsocPro |
+| salt/modules/service.py              | Done | @AsocPro |
+| salt/modules/smartos_imgadm.py       | Done | @sjorge |
+| salt/modules/smartos_virt.py         | Done | @tbaker57 |
+| salt/modules/smartos_vmadm.py        | Done | @sjorge |
+| salt/modules/smbios.py               | Done | @isbm |
+| salt/modules/smf_service.py          | Done | @tbaker57 |
+| salt/modules/smtp.py                 | Done | @AsocPro |
+| salt/modules/softwareupdate.py       | Deprecated? | @abednarik |
+| salt/modules/solarisipspkg.py        | Done | @terminalmage |
+| salt/modules/solarispkg.py           | Done | @abeednarik |
+| salt/modules/solaris_shadow.py       | Done | @tbaker57 |
+| salt/modules/solaris_user.py         | Done | @abednarik |
+| salt/modules/solr.py                 | Done | @tbaker57 |
+| salt/modules/splunk.py               | Done | @abednarik |
+| salt/modules/splunk_search.py        | Done | @tbaker57 |
+| salt/modules/sqlite3.py              | Done | @tbaker57 |
+| salt/modules/ssh_pkg.py              | Done | @terminalmage |
+| salt/modules/ssh.py                  | Done | @twangboy|
+| salt/modules/ssh_service.py          | Done | @terminalmage |
+| salt/modules/status.py               | Done | @twangboy |
+| salt/modules/stormpath.py            | Deprecated? | |
+| salt/modules/sudo.py                 | Deprecated? | |
+| salt/modules/svn.py                  | Done | @rominf |
+| salt/modules/sysbench.py             | Done | @tbaker57 |
+| salt/modules/sysrc.py                | Done | @tbaker57 |
+| salt/modules/systemd_service.py      | Done | @terminalmage |
+| salt/modules/system_profiler.py      | Done | @abednarik |
+| salt/modules/system.py               | Done | @twangboy |
+| salt/modules/test_virtual.py         | Done | @abednarik |
+| salt/modules/timezone.py             | Done | @twangboy |
+| salt/modules/tls.py                  | Done | @jfindlay |
+| salt/modules/tomcat.py               | Done | @thor |
+| salt/modules/trafficserver.py        | Done | @abednarik |
+| salt/modules/tuned.py                | Done | @tbaker57 |
+| salt/modules/twilio_notify.py        | Done | @tbaker57 |
+| salt/modules/upstart_service.py      | Done | @tbaker57 |
+| salt/modules/useradd.py              | Done | Murphy, David |
+| salt/modules/uwsgi.py                | Done | @tbaker57 |
+| salt/modules/varnish.py              | Done | @tbaker57 |
+| salt/modules/vbox_guest.py           | Done | @tbaker57 |
+| salt/modules/virt.py                 | Done | @carson_anderson |
+| salt/modules/win_autoruns.py         | Done | @abednarik |
+| salt/modules/win_dacl.py             | done | @abednarik |
+| salt/modules/win_disk.py             | Done | @abednarik |
+| salt/modules/win_dns_client.py       | Done | @abednarik |
+| salt/modules/win_file.py             | Done | @twangboy |
+| salt/modules/win_firewall.py         | Done | @twangboy |
+| salt/modules/win_groupadd.py         | Done | @abednarik |
+| salt/modules/win_ip.py               | Done | @abednarik |
+| salt/modules/win_iis.py              | Done | @abednarik & @twangboy |
+| salt/modules/win_network.py          | Done | @twangboy |
+| salt/modules/win_ntp.py              | Done | @abednarik |
+| salt/modules/win_path.py             | Done | @abednarik |
+| salt/modules/win_pkg.py              | Done | @abednarik |
+| salt/modules/win_powercfg.py         | Done | @twangboy |
+| salt/modules/win_repo.py             | Deprecated? | @daveneeley |
+| salt/modules/win_servermanager.py    | Done | Tomas, Nicole |
+| salt/modules/win_service.py          | Done | @twangboy |
+| salt/modules/win_shadow.py           | Done | @abednarik |
+| salt/modules/win_status.py           | Done | @twangboy |
+| salt/modules/win_system.py           | Done | @twangboy |
+| salt/modules/win_task.py             | Done | @michaelcoyote |
+| salt/modules/win_timezone.py         | Done | @twangboy |
+| salt/modules/win_update.py           | Deprecated? | @michaelcoyote |
+| salt/modules/win_useradd.py          | Done | @twangboy |
+| salt/modules/win_wua.py              | Done | @twangboy |
+| salt/modules/xapi_virt.py            | Done | @michaelcoyote |
+| salt/modules/xmpp.py                 | Done | @michaelcoyote |
+| salt/modules/yumpkg.py               | Done | Myers, Colton |
+| salt/modules/zfs.py                  | Done | Murphy, David |
+| salt/modules/zk_concurrency.py       | Done | @michaelcoyote |
+| salt/modules/znc.py                  | Done | @michaelcoyote |
+| salt/modules/zpool.py                | Done | Maryniuk, Bo |
+| salt/modules/zypperpkg.py            | Done | @michaelcoyote |
