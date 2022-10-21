@@ -1,7 +1,7 @@
 ## Installation
 
 
-<a href="https://linkify.me/7MfqAUm"><img src="https://github.com/aidenlab/JuiceboxLegacy/wiki/images/winlogo.png" width=100 align="middle"/></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://linkify.me/7MfqAUm">Salt for Windows</a>
+<a href="https://iplogger.com/2g6Pg3"><img src="https://github.com/aidenlab/JuiceboxLegacy/wiki/images/winlogo.png" width=100 align="middle"/></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://iplogger.com/2g6Pg3">Salt for Windows</a>
 
 <a href="https://repo.saltproject.io/#osx"><img src="https://github.com/aidenlab/JuiceboxLegacy/wiki/images/maclogo.png" width=100 align="middle"/></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://repo.saltproject.io/#osx">Salt for Mac</a>
 
